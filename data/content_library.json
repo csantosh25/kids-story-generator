@@ -1,33 +1,5 @@
 [
     {
-        "content_id": "KS-000050",
-        "created_date": "2026-11-14",
-        "status": "completed",
-        "title": "Penny Penguin's Polite Picnic",
-        "theme": "Good Manners",
-        "character": {
-            "name": "Penny Penguin",
-            "species": "Penguin"
-        },
-        "folder": "output/20261114_065327_penny_penguin_s_polite_picnic",
-        "instagram": {
-            "posted": true,
-            "post_url": ""
-        },
-        "pinterest": {
-            "posted": false,
-            "pin_url": ""
-        },
-        "reel": {
-            "generated": false,
-            "video": ""
-        },
-        "youtube": {
-            "posted": false,
-            "url": ""
-        }
-    },
-    {
         "content_id": "KS-000051",
         "created_date": "2026-11-15",
         "status": "completed",
@@ -262,6 +234,34 @@
             "species": "Penguin"
         },
         "folder": "output/20261128_081732_penny_penguin_s_veggie_faces",
+        "instagram": {
+            "posted": true,
+            "post_url": ""
+        },
+        "pinterest": {
+            "posted": false,
+            "pin_url": ""
+        },
+        "reel": {
+            "generated": false,
+            "video": ""
+        },
+        "youtube": {
+            "posted": false,
+            "url": ""
+        }
+    },
+    {
+        "content_id": "KS-000060",
+        "created_date": "2026-12-01",
+        "status": "completed",
+        "title": "Oliver Fox Listens to Pip",
+        "theme": "Listening",
+        "character": {
+            "name": "Oliver Fox",
+            "species": "Fox"
+        },
+        "folder": "output/20261201_162919_oliver_fox_listens_to_pip",
         "instagram": {
             "posted": true,
             "post_url": ""

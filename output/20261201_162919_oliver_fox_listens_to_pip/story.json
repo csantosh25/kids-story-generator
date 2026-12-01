@@ -1,0 +1,122 @@
+{
+    "story_info": {
+        "title": "Oliver Fox Listens to Pip",
+        "subtitle": "A story about listening to friends",
+        "theme": "Listening",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Listening carefully helps our friends feel happy and cared for."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Oliver Fox",
+            "species": "Fox",
+            "appearance": "Oliver is a slim young fox with bright orange-red fur, a fluffy white-tipped tail, and perky triangular ears. He has clever amber eyes and a playful, confident grin.",
+            "personality": "Funny, Creative, Friendly, Brave"
+        },
+        "supporting_characters": [
+            {
+                "name": "Pip",
+                "species": "Bird",
+                "appearance": "A small blue bird with a yellow chest and tiny orange feet.",
+                "role": "Needs Oliver's help to reach a high berry and struggles to get his attention at first."
+            }
+        ]
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D illustration, Oliver Fox, a slim young fox with bright orange-red fur, a fluffy white-tipped tail, and perky triangular ears, clever amber eyes, and a playful, confident grin. He is sitting attentively on the forest floor, looking at Pip the bird. Pip is a small blue bird with a yellow chest and tiny orange feet, perched on a twig next to Oliver. In the background, there is a fort made of leaves and twigs. A red berry is visible on a high bush. Sunny Maple Woods, warm and friendly mood, soft lighting, pastel colours, vertical composition, Instagram friendly.",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Sunny Maple Woods",
+        "visual_action": "Oliver Fox listens closely to Pip the bird",
+        "visual_object": "A fort made of leaves and twigs, a red berry",
+        "mood": "Warm and friendly"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "Building a Super Fort",
+            "text": "Oliver Fox loved sunny afternoons. He was in his favourite Maple Woods. Today, Oliver built a super-duper fort. He stacked big leaves and strong twigs. He hummed a happy little tune. \"This will be the best fort ever!\" Oliver said. He imagined playing fun games inside his fort. A little blue bird landed on a branch. It was Pip, Oliver's small friend. Pip chirped loudly. He tried to tell Oliver something important.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "forest",
+            "icon": "tree",
+            "speaker_notes": "Oliver Fox is busy building his fort in the Maple Woods, while his friend Pip tries to get his attention."
+        },
+        {
+            "page": 2,
+            "title": "Pip Needs a Listener",
+            "text": "Oliver kept building his fort very fast. He wanted to finish it quickly. He picked up more long twigs. \"Almost done!\" he mumbled to himself. Pip chirped again, a little louder. \"Chirp! Chirp!\" Oliver smiled but did not look up. \"Yes, Pip, it's very exciting!\" he said. He thought Pip was excited about the fort. But Pip's tiny wings fluttered very fast. He still needed Oliver to really listen to him.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "fox playing",
+            "icon": "leaf",
+            "speaker_notes": "Oliver is focused on his building, not noticing Pip's growing urgency. Pip is trying harder to communicate."
+        },
+        {
+            "page": 3,
+            "title": "Stopping to Listen",
+            "text": "Pip looked down at his tiny feet. He felt a little bit sad. Oliver finally looked up from his fort. He saw Pip's small, sad face. \"Oh, Pip! What is wrong?\" Oliver asked. He put down his twigs. He stopped building. Oliver sat down right next to Pip. He looked into Pip's bright, small eyes. \"Tell me all about it, friend,\" Oliver said softly. He was ready to listen very carefully now.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "friends talking",
+            "icon": "chat bubble",
+            "speaker_notes": "Oliver realizes Pip is sad and stops his activity to truly listen to his friend."
+        },
+        {
+            "page": 4,
+            "title": "Pip's High Berry",
+            "text": "Pip fluffed his blue feathers. He began to tell his story. \"My best berry! It is stuck,\" Pip chirped. \"It is high up on the tall bush.\" Oliver saw a shiny red berry. It was indeed very high. Pip tried to fly up many times. But the branch was too thin to land on. \"I cannot reach it alone,\" Pip said. Oliver thought hard. \"Let's solve it together!\"",
+            "background_color": "#FDE9D9",
+            "visual_theme": "berry bush",
+            "icon": "berry",
+            "speaker_notes": "Pip explains his problem about the unreachable berry, and Oliver, having listened, offers to help."
+        },
+        {
+            "page": 5,
+            "title": "Sharing a Sweet Afternoon",
+            "text": "Oliver thought of a clever idea. He found a long, strong vine. \"Hold onto this, Pip!\" Oliver said. He swung the vine gently over the branch. Pip held on tight with his feet. Oliver pulled the vine carefully down. Pop! The berry fell right into Pip's tiny beak. Pip was so happy! He ate the yummy berry. Oliver felt good too. Listening helped his friend. They smiled, sharing a sweet afternoon.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "friends happy",
+            "icon": "smile",
+            "speaker_notes": "Oliver and Pip solve the problem together, and both feel happy. The story ends with a warm, comforting feeling."
+        }
+    ],
+    "instagram": {
+        "caption": "Oliver Fox learns that sometimes, the best adventures start with listening! 🦊✨ What happy moments do you share by listening to your friends? #Bedtime01Fables #OliverFox",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#OliverFox"
+        ]
+    },
+    "email": {
+        "subject": "Oliver Fox Learns to Listen! A New Wonderwood Valley Adventure!",
+        "preview": "Join Oliver Fox in Maple Woods as he discovers the importance of listening to his friends. A warm story for your little one!"
+    },
+    "youtube": {
+        "title": "Oliver Fox Listens to Pip - A Wonderwood Valley Friendship Story",
+        "description": "Join Oliver Fox in a fun afternoon adventure in Maple Woods! Oliver is busy building his fort, but his friend Pip needs his help. Can Oliver learn to stop and listen carefully? Discover how good listening makes friendships strong and helps friends feel happy. A heartwarming story for children aged 4-7 about building strong friendships and the magic of paying attention. From the beloved Wonderwood Valley series. #OliverFox #FriendshipStories #KidsLearning",
+        "keywords": [
+            "Oliver Fox story",
+            "children's story",
+            "listening skills",
+            "friendship lesson",
+            "Wonderwood Valley"
+        ]
+    },
+    "publishing": {
+        "hook": "Ever wonder how listening can make friends super happy?",
+        "instagram_caption_short": "Oliver Fox is building a fantastic fort! But his little friend Pip needs him to listen. Discover how Oliver's clever ears make a big difference for Pip. A sweet story about listening and friendship! 🦊✨ Follow @bedtime01fables for a new little adventure every day.",
+        "instagram_caption_long": "In the sunny Maple Woods, Oliver Fox is busy creating the most amazing fort! He's stacking leaves and twigs, buzzing with excitement. But a little chirping friend, Pip the bird, has a problem only Oliver can help with. At first, Oliver is too focused on his fort, but soon he notices Pip's sad face. He stops, sits down, and listens carefully to every little chirp. What problem does Pip have? And how will Oliver's brave and friendly heart find a solution? This lovely story shows how important it is to listen to our friends and how it makes our friendships stronger and happier. Join Oliver and Pip in a sweet afternoon adventure! Follow @bedtime01fables for a new little adventure every day.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#OliverFox",
+            "#KidsStories",
+            "#FriendshipGoals",
+            "#WonderwoodValley"
+        ],
+        "first_comment": "What makes your little one feel listened to and happy?",
+        "alt_text": "Oliver Fox, a red fox, sits with a small blue bird named Pip, listening intently. A fort is built behind them, and a high red berry is on a bush.",
+        "call_to_action": "Follow @bedtime01fables for a new little adventure every day.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "What was your favorite part of the story, and what would you have done if you were there?"
+    }
+}

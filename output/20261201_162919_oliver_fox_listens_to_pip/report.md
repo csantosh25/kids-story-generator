@@ -3,35 +3,35 @@
 ## Story Information
 
 Title:
-Penny Penguin's Polite Picnic
+Oliver Fox Listens to Pip
 
 Subtitle:
-Sharing with good manners
+A story about listening to friends
 
 Theme:
-Good Manners
+Listening
 
 Moral:
-Good manners make friends happy and every day fun!
+Listening carefully helps our friends feel happy and cared for.
 
 Reading Time:
 2 minutes
 
 Target Age:
-3-6
+4-7
 
 ---
 
 ## Character
 
 Name:
-Penny Penguin
+Oliver Fox
 
 Species:
-Penguin
+Fox
 
 Personality:
-Healthy, Sporty, Cheerful, Helpful
+Funny, Creative, Friendly, Brave
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-202
+354
 
 Generated:
-2026-11-14 06:53:49
+2026-12-01 16:29:49
 
 ---
 
