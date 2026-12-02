@@ -1,0 +1,109 @@
+{
+    "story_info": {
+        "title": "Luna Owl Tests the Floating Leaf",
+        "subtitle": "A Wednesday science adventure",
+        "theme": "Science Experiments",
+        "target_age": "3-6",
+        "reading_time": "2 minutes",
+        "moral": "Asking questions helps us learn new things."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Luna Owl",
+            "species": "Owl",
+            "appearance": "Luna is a small owl with soft lavender-grey feathers, big round golden eyes, and two tufted feathers above her head like little eyebrows. Her wings have a gentle speckled pattern.",
+            "personality": "Wise, Curious, Calm, Encouraging"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D style, soft lighting, pastel colors, vertical composition. Luna Owl stands by a sunny pond, looking closely at a green leaf floating on the water. Warm cinematic lighting, children's book illustration.",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "a sunny pond",
+        "visual_action": "Luna Owl looks closely at a floating leaf",
+        "visual_object": "a green leaf",
+        "mood": "warm and playful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "The Big Question",
+            "text": "Luna Owl sat by the blue pond in Wonderwood Valley. She saw a small green leaf on the water. She tilted her head. Why does the leaf stay on top of the water? Every question opens a new adventure!",
+            "background_color": "#E3F2FD",
+            "visual_theme": "pond",
+            "icon": "water",
+            "speaker_notes": "Introduce Luna and her question about the leaf."
+        },
+        {
+            "page": 2,
+            "title": "Looking Close",
+            "text": "Luna wanted to know more. She flew down to the water edge. She picked up a tiny pebble with her beak. She dropped the pebble right into the pond. Plop! The pebble went straight down to the mud.",
+            "background_color": "#FFF9C4",
+            "visual_theme": "water",
+            "icon": "sparkle",
+            "speaker_notes": "Show Luna testing a pebble in the water."
+        },
+        {
+            "page": 3,
+            "title": "Trying Again",
+            "text": "Luna looked at the leaf again. The leaf did not sink. It sat right on top of the water. Luna picked up a dry stick. She placed the stick on the water. The stick floated too! Luna smiled a big happy smile.",
+            "background_color": "#E8F5E9",
+            "visual_theme": "nature",
+            "icon": "leaf",
+            "speaker_notes": "Luna tests a stick and sees it float."
+        },
+        {
+            "page": 4,
+            "title": "Happy Learning",
+            "text": "Luna knew why now. Some things are too heavy, so they sink. Other things are light, so they float on top. Testing things is fun. Luna looked at her floating leaf and felt very happy.",
+            "background_color": "#FCE4EC",
+            "visual_theme": "sun",
+            "icon": "smile",
+            "speaker_notes": "Luna figures out why things float."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Luna Owl as she tests what sinks and what floats in Wonderwood Valley! A fun science story for curious little minds. Save this for storytime today. #Bedtime01Fables #LunaOwl",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#LunaOwl",
+            "#KidsStories",
+            "#ScienceForKids",
+            "#Parenting"
+        ]
+    },
+    "email": {
+        "subject": "Can leaves float? Ask Luna Owl!",
+        "preview": "Join Luna Owl for a fun science experiment by the pond today."
+    },
+    "youtube": {
+        "title": "Luna Owl Tests the Floating Leaf | Wonderwood Valley Stories",
+        "description": "Join Luna Owl in Wonderwood Valley as she explores why some things float and some things sink. Perfect for young children who love asking questions!",
+        "keywords": [
+            "kids stories",
+            "science experiments for kids",
+            "owl story",
+            "Wonderwood Valley",
+            "learning stories"
+        ]
+    },
+    "publishing": {
+        "hook": "Why does a leaf float while a pebble sinks? Luna Owl wants to know!",
+        "instagram_caption_short": "Why does a leaf float while a pebble sinks? Join Luna Owl by the pond to find out! Every question opens a new adventure. Save this story for your next reading time. #Bedtime01Fables #LunaOwl",
+        "instagram_caption_long": "Why does a leaf float while a pebble sinks? Join Luna Owl by the pond in Wonderwood Valley as she tests different things in the water! This sweet science adventure helps little ones explore the world around them through simple experiments. Every question opens a new adventure! Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#LunaOwl",
+            "#KidsStories",
+            "#ScienceForKids",
+            "#Parenting"
+        ],
+        "first_comment": "What is your little one's favorite thing to test in the water? Let us know below! 💧",
+        "alt_text": "Luna Owl looking at a green leaf floating on a blue pond in a sunny forest.",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "What are some other things we can test to see if they float or sink?"
+    }
+}

@@ -3,16 +3,16 @@
 ## Story Information
 
 Title:
-Barnaby Bunny and the Gentle Wind
+Luna Owl Tests the Floating Leaf
 
 Subtitle:
-A calming story about finding peace.
+A Wednesday science adventure
 
 Theme:
-Gentle Wind
+Science Experiments
 
 Moral:
-Listening to soft sounds can help you relax and feel calm.
+Asking questions helps us learn new things.
 
 Reading Time:
 2 minutes
@@ -25,26 +25,26 @@ Target Age:
 ## Character
 
 Name:
-Barnaby Bunny
+Luna Owl
 
 Species:
-Rabbit
+Owl
 
 Personality:
-Gentle, Sleepy, Kind, Imaginative
+Wise, Curious, Calm, Encouraging
 
 ---
 
 ## Statistics
 
 Slides:
-5
+4
 
 Total Words:
-191
+154
 
 Generated:
-2026-11-15 06:59:40
+2026-12-02 21:54:13
 
 ---
 
