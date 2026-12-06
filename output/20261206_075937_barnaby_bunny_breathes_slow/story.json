@@ -1,0 +1,117 @@
+{
+    "story_info": {
+        "title": "Barnaby Bunny Breathes Slow",
+        "subtitle": "A gentle night forest story for sleepy little ones",
+        "theme": "Night Forest",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Taking slow breaths helps the body relax for sleep."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Barnaby Bunny",
+            "species": "Rabbit",
+            "appearance": "Barnaby is a small, soft grey-and-white bunny with long floppy ears, round sleepy eyes, and a little pink nose. He has a plush, huggable, storybook-soft look.",
+            "personality": "Gentle, Sleepy, Kind, Imaginative"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital illustration of a small soft grey and white bunny with floppy ears sitting in a quiet night forest under soft glowing fireflies, warm cinematic lighting, pastel colors, vertical composition, children book style",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "a quiet night forest",
+        "visual_action": "Barnaby Bunny sits quietly and takes a slow breath",
+        "visual_object": "glow-in-the-dark fireflies",
+        "mood": "calm and comforting"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "The Night Forest",
+            "text": "The sun went down in Moonlight Meadow. The sky turned deep blue. Little Barnaby Bunny sat on the soft green grass. He looked up at the tall trees. The day was over. It was time to rest. Barnaby felt a little wiggle in his tummy. He had so much fun today, but his legs felt very tired now.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "night",
+            "icon": "moon",
+            "speaker_notes": "Introduce the night setting and Barnaby feeling tired."
+        },
+        {
+            "page": 2,
+            "title": "Soft Little Breaths",
+            "text": "Barnaby pulled his long floppy ears down. He closed his sleepy eyes. He wanted to feel calm before bed. His friend Wise Owl told him a special trick. Barnaby took a deep breath in through his pink nose. He counted to three in his head. One, two, three. His soft white tummy grew big like a little balloon.",
+            "background_color": "#EAE4D9",
+            "visual_theme": "forest",
+            "icon": "tree",
+            "speaker_notes": "Barnaby learns the breathing technique."
+        },
+        {
+            "page": 3,
+            "title": "Letting It Out",
+            "text": "Then Barnaby let the air out very slowly. He made a soft sound like the wind in the trees. Whoosh went the air. His little tummy went flat again. He did it one more time. In went the cool night air. Out went the busy thoughts from the day. Barnaby felt his shoulders drop down to the grass.",
+            "background_color": "#DDE8F0",
+            "visual_theme": "night",
+            "icon": "wind",
+            "speaker_notes": "Barnaby exhales and relaxes his body."
+        },
+        {
+            "page": 4,
+            "title": "Friendly Fireflies",
+            "text": "A few bright fireflies danced around his long ears. They blinked yellow light in the dark. They did not make a sound. They just floated gently in the cool air. Barnaby watched them glow and fade. He took one more slow breath. His long floppy ears felt heavy and warm on his back. He smiled a tiny sleepy smile.",
+            "background_color": "#F5E6CC",
+            "visual_theme": "magic",
+            "icon": "sparkle",
+            "speaker_notes": "Fireflies add to the calm night atmosphere."
+        },
+        {
+            "page": 5,
+            "title": "Ready for Rest",
+            "text": "Barnaby curled up in his cosy little bed of leaves. He was safe and warm in the dark forest. Taking slow breaths made his body feel so relaxed. Sweet dreams begin with a smile, he thought to himself. He closed his eyes and drifted off into a deep, happy rest.",
+            "background_color": "#E5E1EE",
+            "visual_theme": "night",
+            "icon": "bed",
+            "speaker_notes": "Conclusion where Barnaby falls asleep peacefully."
+        }
+    ],
+    "instagram": {
+        "caption": "Help your little one wind down with Barnaby Bunny tonight. #Bedtime01Fables #BarnabyBunny",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BarnabyBunny",
+            "#KidsStories",
+            "#BedtimeRoutine",
+            "#MindfulnessForKids"
+        ]
+    },
+    "email": {
+        "subject": "Help your little one relax tonight with Barnaby Bunny",
+        "preview": "Join Barnaby Bunny in the night forest for a calming breathing adventure."
+    },
+    "youtube": {
+        "title": "Barnaby Bunny Breathes Slow | Bedtime Story for Kids",
+        "description": "Join Barnaby Bunny in Wonderwood Valley for a calming night forest adventure that helps little ones relax before sleep.",
+        "keywords": [
+            "bedtime story",
+            "Barnaby Bunny",
+            "Wonderwood Valley",
+            "relaxation for kids"
+        ]
+    },
+    "publishing": {
+        "hook": "Is your little one finding it hard to calm down tonight?",
+        "instagram_caption_short": "Join Barnaby Bunny in the night forest as he learns a simple breathing trick to calm his body. Perfect for winding down before rest. Save this story for tonight! #Bedtime01Fables #BarnabyBunny",
+        "instagram_caption_long": "Sundays are for resting and getting ready for a new week. Join Barnaby Bunny in the quiet night forest as he learns how to take slow, deep breaths to help his body relax. With soft fireflies and a gentle pace, this story is designed to help your little one transition smoothly into a calm state of mind before sleep. Sweet dreams begin with a smile! 💛 Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BarnabyBunny",
+            "#KidsStories",
+            "#BedtimeRoutine",
+            "#MindfulnessForKids"
+        ],
+        "first_comment": "What helps your little one relax before sleep? Let us know below! 👇",
+        "alt_text": "Barnaby Bunny sitting in a night forest with fireflies glowing around him",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "Can you take three big, slow breaths with Barnaby Bunny right now?"
+    }
+}

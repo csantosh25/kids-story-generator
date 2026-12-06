@@ -3,16 +3,16 @@
 ## Story Information
 
 Title:
-Oliver Fox and the Great Berry Mix-Up
+Barnaby Bunny Breathes Slow
 
 Subtitle:
-A story about friendship and forgiveness.
+A gentle night forest story for sleepy little ones
 
 Theme:
-Forgiveness
+Night Forest
 
 Moral:
-Friends forgive each other.
+Taking slow breaths helps the body relax for sleep.
 
 Reading Time:
 2 minutes
@@ -25,13 +25,13 @@ Target Age:
 ## Character
 
 Name:
-Oliver Fox
+Barnaby Bunny
 
 Species:
-Fox
+Rabbit
 
 Personality:
-Funny, Creative, Friendly, Brave
+Gentle, Sleepy, Kind, Imaginative
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-237
+283
 
 Generated:
-2026-11-17 08:19:31
+2026-12-06 07:59:56
 
 ---
 

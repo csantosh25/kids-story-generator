@@ -1,33 +1,5 @@
 [
     {
-        "content_id": "KS-000052",
-        "created_date": "2026-11-17",
-        "status": "completed",
-        "title": "Oliver Fox and the Great Berry Mix-Up",
-        "theme": "Forgiveness",
-        "character": {
-            "name": "Oliver Fox",
-            "species": "Fox"
-        },
-        "folder": "output/20261117_081910_oliver_fox_and_the_great_berry_mix_up",
-        "instagram": {
-            "posted": true,
-            "post_url": ""
-        },
-        "pinterest": {
-            "posted": false,
-            "pin_url": ""
-        },
-        "reel": {
-            "generated": false,
-            "video": ""
-        },
-        "youtube": {
-            "posted": false,
-            "url": ""
-        }
-    },
-    {
         "content_id": "KS-000053",
         "created_date": "2026-11-18",
         "status": "completed",
@@ -262,6 +234,34 @@
             "species": "Owl"
         },
         "folder": "output/20261202_215347_luna_owl_tests_the_floating_leaf",
+        "instagram": {
+            "posted": true,
+            "post_url": ""
+        },
+        "pinterest": {
+            "posted": false,
+            "pin_url": ""
+        },
+        "reel": {
+            "generated": false,
+            "video": ""
+        },
+        "youtube": {
+            "posted": false,
+            "url": ""
+        }
+    },
+    {
+        "content_id": "KS-000062",
+        "created_date": "2026-12-06",
+        "status": "completed",
+        "title": "Barnaby Bunny Breathes Slow",
+        "theme": "Night Forest",
+        "character": {
+            "name": "Barnaby Bunny",
+            "species": "Rabbit"
+        },
+        "folder": "output/20261206_075937_barnaby_bunny_breathes_slow",
         "instagram": {
             "posted": true,
             "post_url": ""
