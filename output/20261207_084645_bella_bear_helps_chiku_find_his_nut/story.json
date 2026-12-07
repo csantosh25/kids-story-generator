@@ -1,0 +1,125 @@
+{
+    "story_info": {
+        "title": "Bella Bear Helps Chiku Find His Nut",
+        "subtitle": "A sweet day in Sunny Forest",
+        "theme": "Helping Animals",
+        "target_age": "3-6",
+        "reading_time": "2 minutes",
+        "moral": "Kind hearts make happy days!"
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Bella Bear",
+            "species": "Bear",
+            "appearance": "Bella is a small, round brown bear cub with soft honey-colored fur, warm dark eyes, and a gentle smile. She has a little cream-colored tummy patch and short rounded ears.",
+            "personality": "Kind, Helpful, Gentle, Patient"
+        },
+        "supporting_characters": [
+            {
+                "name": "Chiku",
+                "species": "Squirrel",
+                "appearance": "A tiny brown squirrel with a big fluffy tail and bright black eyes.",
+                "role": "Lost his special nut and needs help finding it"
+            }
+        ]
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D style illustration of Bella Bear helping a tiny squirrel named Chiku in Sunny Forest, warm cinematic lighting, soft pastel colors, vertical composition, children book style",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Sunny Forest",
+        "visual_action": "Bella Bear looks under a green leaf for a nut with Chiku",
+        "visual_object": "a large green leaf",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "A Sad Little Squirrel",
+            "text": "Bella Bear walked in Sunny Forest. The sun was warm. She saw a small squirrel sitting near a big tree. It was Chiku. Chiku looked very sad. Bella walked up to him with a soft smile.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "forest",
+            "icon": "tree",
+            "speaker_notes": "Introduce the main character and setting warmly."
+        },
+        {
+            "page": 2,
+            "title": "The Missing Nut",
+            "text": "Bella sat down on the grass next to Chiku. She asked him why he looked sad. Chiku said he lost his best nut. He looked all around the big tree, but he could not find it anywhere.",
+            "background_color": "#FFF2CC",
+            "visual_theme": "meadow",
+            "icon": "flower",
+            "speaker_notes": "Show the problem clearly."
+        },
+        {
+            "page": 3,
+            "title": "Let Us Look Together",
+            "text": "Bella gave Chiku a gentle hug. She told him not to worry. Bella said they would look together. Kind hearts make happy days! Bella looked under a big green leaf. Chiku looked behind a rock.",
+            "background_color": "#D5E8D4",
+            "visual_theme": "garden",
+            "icon": "leaf",
+            "speaker_notes": "Demonstrate teamwork and empathy."
+        },
+        {
+            "page": 4,
+            "title": "A Happy Find",
+            "text": "Then Bella saw something round and brown. It was right under a yellow flower. Bella pointed to it with a smile. Chiku hopped over fast. It was his missing nut! Chiku jumped up and down with joy.",
+            "background_color": "#E1D5E7",
+            "visual_theme": "flower",
+            "icon": "sparkle",
+            "speaker_notes": "Resolve the problem happily."
+        },
+        {
+            "page": 5,
+            "title": "Big Smiles",
+            "text": "Chiku thanked Bella for her help. He gave her a small red berry. Bella thanked her little friend. They sat together in the warm sun and ate sweet berries. Bella felt very happy inside.",
+            "background_color": "#F8CECC",
+            "visual_theme": "sun",
+            "icon": "sun",
+            "speaker_notes": "End with a calm and comforting feeling."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Bella Bear in Sunny Forest as she helps her little friend Chiku find his missing nut! A sweet story about kindness and friendship for little ones.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BellaBear",
+            "#KidsStories",
+            "#Kindness",
+            "#ChildrenBooks"
+        ]
+    },
+    "email": {
+        "subject": "Bella Bear Helps Chiku Find His Nut",
+        "preview": "Read today's sweet story about kindness with Bella Bear and her little friend Chiku."
+    },
+    "youtube": {
+        "title": "Bella Bear Helps Chiku Find His Nut | Wonderwood Valley Stories",
+        "description": "Join Bella Bear in Sunny Forest as she helps her little friend Chiku find his missing nut. A heartwarming story about empathy and kindness for children.",
+        "keywords": [
+            "Bella Bear",
+            "Wonderwood Valley",
+            "kids stories",
+            "kindness for kids",
+            "bedtime stories"
+        ]
+    },
+    "publishing": {
+        "hook": "What do you do when your forest friend loses their most special treasure?",
+        "instagram_caption_short": "Chiku the squirrel lost his favorite nut! Can Bella Bear help him find it? Read today's sweet story about kindness in Sunny Forest. Save this for your next reading time!",
+        "instagram_caption_long": "Chiku the squirrel is very sad because he lost his favorite nut in Sunny Forest. But kind Bella Bear is here to help! Together, they search under leaves and flowers until they find it. A gentle story to teach little ones about empathy, helping others, and the joy of friendship. Save this story for your next reading time!",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BellaBear",
+            "#KidsStories",
+            "#Kindness",
+            "#ChildrenBooks"
+        ],
+        "first_comment": "🥕 What is your little one's favorite way to help a friend in need?",
+        "alt_text": "Bella Bear the brown bear cub smiling warmly next to a small squirrel in a sunny green forest.",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "How did Bella make Chiku feel better when he was sad?"
+    }
+}

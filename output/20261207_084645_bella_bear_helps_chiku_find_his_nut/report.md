@@ -3,35 +3,35 @@
 ## Story Information
 
 Title:
-Luna Owl's Letter Adventure
+Bella Bear Helps Chiku Find His Nut
 
 Subtitle:
-Discovering New Words
+A sweet day in Sunny Forest
 
 Theme:
-Letters
+Helping Animals
 
 Moral:
-Curiosity helps us learn new things.
+Kind hearts make happy days!
 
 Reading Time:
 2 minutes
 
 Target Age:
-4-7
+3-6
 
 ---
 
 ## Character
 
 Name:
-Luna Owl
+Bella Bear
 
 Species:
-Owl
+Bear
 
 Personality:
-Wise, Curious, Calm, Encouraging
+Kind, Helpful, Gentle, Patient
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-201
+179
 
 Generated:
-2026-11-18 07:51:05
+2026-12-07 08:47:05
 
 ---
 
