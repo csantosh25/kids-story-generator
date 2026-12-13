@@ -3,16 +3,16 @@
 ## Story Information
 
 Title:
-Toby Turtle Helps Little Pip
+Barnaby Bunny Feels the Gentle Wind
 
 Subtitle:
-A Friendly Rescue by Crystal Lake
+A Sunday evening relaxation story
 
 Theme:
-Birds
+Gentle Wind
 
 Moral:
-We can all help protect nature and its creatures.
+Quiet breathing helps the body rest.
 
 Reading Time:
 2 minutes
@@ -25,26 +25,26 @@ Target Age:
 ## Character
 
 Name:
-Toby Turtle
+Barnaby Bunny
 
 Species:
-Sea Turtle
+Rabbit
 
 Personality:
-Patient, Thoughtful, Nature Lover, Calm
+Gentle, Sleepy, Kind, Imaginative
 
 ---
 
 ## Statistics
 
 Slides:
-5
+4
 
 Total Words:
-212
+138
 
 Generated:
-2026-11-19 07:47:13
+2026-12-13 13:44:48
 
 ---
 

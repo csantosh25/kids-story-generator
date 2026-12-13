@@ -1,0 +1,108 @@
+{
+    "story_info": {
+        "title": "Barnaby Bunny Feels the Gentle Wind",
+        "subtitle": "A Sunday evening relaxation story",
+        "theme": "Gentle Wind",
+        "target_age": "3-6",
+        "reading_time": "2 minutes",
+        "moral": "Quiet breathing helps the body rest."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Barnaby Bunny",
+            "species": "Rabbit",
+            "appearance": "Barnaby is a small, soft grey-and-white bunny with long floppy ears, round sleepy eyes, and a little pink nose. He has a plush, huggable, storybook-soft look.",
+            "personality": "Gentle, Sleepy, Kind, Imaginative"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital illustration of Barnaby Bunny sitting in Moonlight Meadow, a small soft grey-and-white bunny with long floppy ears, round sleepy eyes, and a little pink nose, feeling a gentle breeze, soft pastel evening colors, warm cinematic lighting, vertical composition, children book style",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Moonlight Meadow",
+        "visual_action": "Barnaby Bunny sits quietly in the grass and feels a soft breeze",
+        "visual_object": "soft green grass and small wildflowers",
+        "mood": "calm and relaxing"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "Evening in the Meadow",
+            "text": "Sunday evening came to Moonlight Meadow. The sun went down behind the trees. Barnaby Bunny sat on the soft green grass. His long floppy ears relaxed. It was time to slow down for the day.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "evening",
+            "icon": "sunset",
+            "speaker_notes": "Introduce the calm setting of Moonlight Meadow."
+        },
+        {
+            "page": 2,
+            "title": "The Gentle Wind",
+            "text": "A soft breeze blew across the grass. *Whoosh.* It tickled Barnaby's little pink nose. The gentle wind rustled the tall green stems. Barnaby closed his round sleepy eyes to listen.",
+            "background_color": "#E9F5ED",
+            "visual_theme": "wind",
+            "icon": "leaf",
+            "speaker_notes": "Show the gentle wind arriving to help him relax."
+        },
+        {
+            "page": 3,
+            "title": "Breathing with the Breeze",
+            "text": "Barnaby took a slow, deep breath in. He let the cool air fill his tummy. Then he let the breath out slowly. Just like the wind, he breathed in and out. His soft body felt light and calm.",
+            "background_color": "#EAF2F8",
+            "visual_theme": "air",
+            "icon": "cloud",
+            "speaker_notes": "Teach the relaxation breathing exercise."
+        },
+        {
+            "page": 4,
+            "title": "A Cozy Rest",
+            "text": "The wind sang a quiet song in the grass. Barnaby sat very still. His toes felt warm. His long ears felt heavy and relaxed. He smiled a small, happy smile as the day ended softly.",
+            "background_color": "#F4ECF7",
+            "visual_theme": "night",
+            "icon": "sparkle",
+            "speaker_notes": "Bring the story to a calm and reassuring close."
+        }
+    ],
+    "instagram": {
+        "caption": "Help your little one wind down this Sunday evening with Barnaby Bunny and a gentle breathing exercise! 💛 #Bedtime01Fables #BarnabyBunny",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BarnabyBunny",
+            "#KidsStories",
+            "#Relaxation",
+            "#Parenting"
+        ]
+    },
+    "email": {
+        "subject": "Help your child relax with Barnaby Bunny",
+        "preview": "Join Barnaby Bunny in Moonlight Meadow for a calming Sunday evening story."
+    },
+    "youtube": {
+        "title": "Barnaby Bunny Feels the Gentle Wind | Bedtime Story for Kids",
+        "description": "Join Barnaby Bunny in Moonlight Meadow for a calming Sunday evening story about relaxation and gentle breathing.",
+        "keywords": [
+            "bedtime story",
+            "relaxation for kids",
+            "barnaby bunny",
+            "wonderwood valley"
+        ]
+    },
+    "publishing": {
+        "hook": "Is your little one finding it hard to wind down on Sunday evening?",
+        "instagram_caption_short": "Help your little one slow down this Sunday evening with Barnaby Bunny! Join our soft grey bunny in Moonlight Meadow as he learns how to relax with a gentle breeze. Save this story for your quiet time tonight. 💛",
+        "instagram_caption_long": "Sunday evenings are made for slowing down. In our newest Wonderwood Valley adventure, Barnaby Bunny sits in Moonlight Meadow and feels a soft, cooling breeze. By taking slow, deep breaths right along with the wind, Barnaby relaxes his little grey-and-white body and lets go of the busy day. It is a wonderful, simple way to help little ones calm their minds before the new week begins. Read this together tonight and take a few deep breaths as a family!",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BarnabyBunny",
+            "#KidsStories",
+            "#Relaxation",
+            "#Parenting"
+        ],
+        "first_comment": "What is your child's favourite way to relax after a busy weekend?",
+        "alt_text": "Barnaby Bunny, a small soft grey-and-white rabbit, sitting in a grassy meadow during a calm Sunday evening.",
+        "call_to_action": "Save → 📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "Would you like to take three deep breaths together just like Barnaby Bunny did with the wind?"
+    }
+}
