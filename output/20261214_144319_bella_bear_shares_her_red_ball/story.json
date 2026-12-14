@@ -1,0 +1,125 @@
+{
+    "story_info": {
+        "title": "Bella Bear Shares Her Red Ball",
+        "subtitle": "Bella learns how sharing makes playtime fun",
+        "theme": "Sharing Toys",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Sharing toys brings joy to friends"
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Bella Bear",
+            "species": "Bear",
+            "appearance": "Bella is a small, round brown bear cub with soft honey-colored fur, warm dark eyes, and a gentle smile. She has a little cream-colored tummy patch and short rounded ears.",
+            "personality": "Kind, Helpful, Gentle, Patient"
+        },
+        "supporting_characters": [
+            {
+                "name": "Timmy Turtle",
+                "species": "Turtle",
+                "appearance": "A small green turtle with a round brown shell and a friendly smile.",
+                "role": "Wants to play with the ball"
+            }
+        ]
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital illustration of a small brown bear cub holding a bright red ball in a sunny green park, soft cinematic lighting, warm and cheerful mood, children book illustration style, vertical composition, reserve lower third for title",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "a sunny park",
+        "visual_action": "Bella holds a red ball",
+        "visual_object": "a red ball",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "The New Toy",
+            "text": "Bella Bear had a shiny new red ball. She walked to the park on a bright Monday morning. The sun shone warmly on the green grass. Bella hugged her red ball tight. She felt very happy to play outside today.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "park",
+            "icon": "sun",
+            "speaker_notes": "Bella arrives at the park with her new toy."
+        },
+        {
+            "page": 2,
+            "title": "Timmy Wants to Play",
+            "text": "Timmy Turtle came walking down the path. He stopped near Bella and looked at the red ball. Timmy had no toys with him today. His little green face looked sad because he wanted to play too. Bella saw Timmy standing there all alone.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "park",
+            "icon": "smile",
+            "speaker_notes": "Timmy Turtle arrives and looks at the ball."
+        },
+        {
+            "page": 3,
+            "title": "A Kind Thought",
+            "text": "Bella thought about her favourite toy. She wanted to keep it all to herself. Then Bella looked at Timmy's sad face. She remembered her kind heart. Bella knew that sharing made playtime much more fun for everyone in the park.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "park",
+            "icon": "heart",
+            "speaker_notes": "Bella thinks about sharing her toy."
+        },
+        {
+            "page": 4,
+            "title": "Rolling the Ball",
+            "text": "Bella smiled a warm and gentle smile. She rolled the bright red ball across the grass to Timmy. Timmy caught the ball with his tiny green feet. His face lit up with a big happy grin. He rolled the red ball right back to Bella.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "park",
+            "icon": "ball",
+            "speaker_notes": "Bella shares the ball with Timmy."
+        },
+        {
+            "page": 5,
+            "title": "Happy Friends",
+            "text": "Bella and Timmy played catch all afternoon. They laughed and tossed the red ball back and forth. Bella felt so glad she shared her toy today. Playing together was much better than playing alone. Kind hearts make happy days.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "park",
+            "icon": "star",
+            "speaker_notes": "Bella and Timmy play happily together."
+        }
+    ],
+    "instagram": {
+        "caption": "Bella Bear learns that sharing toys makes playtime much more fun for everyone in the park.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BellaBear",
+            "#KidsStories",
+            "#Kindness",
+            "#SharingToys"
+        ]
+    },
+    "email": {
+        "subject": "Bella Bear Shares Her Red Ball",
+        "preview": "Join Bella Bear in Wonderwood Valley as she learns the joy of sharing with a friend."
+    },
+    "youtube": {
+        "title": "Bella Bear Shares Her Red Ball",
+        "description": "Join Bella Bear in Wonderwood Valley as she learns how sharing toys with friends brings joy to everyone.",
+        "keywords": [
+            "Bella Bear",
+            "Wonderwood Valley",
+            "sharing toys",
+            "kids stories",
+            "children book"
+        ]
+    },
+    "publishing": {
+        "hook": "What happens when Bella Bear has to choose between her new toy and a friend?",
+        "instagram_caption_short": "Bella Bear loves her new red ball, but Timmy Turtle wants to play too. Will Bella share? Read along to find out how sharing brings joy! Save this story for your next reading time. #Bedtime01Fables #BellaBear",
+        "instagram_caption_long": "Wonderwood Valley is full of sweet moments! Today, Bella Bear brings her brand new red ball to the park. When Timmy Turtle arrives with no toys, Bella faces a choice. Should she keep the ball to herself, or share the fun? Discover how a little kindness makes playtime twice as nice for everyone. Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BellaBear",
+            "#KidsStories",
+            "#Kindness",
+            "#SharingToys"
+        ],
+        "first_comment": "Does your little one love sharing their favorite toys with friends?",
+        "alt_text": "Bella Bear holding a bright red ball in a sunny park with Timmy Turtle nearby.",
+        "call_to_action": "Save → Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "What is your favorite toy to share with your friends?"
+    }
+}

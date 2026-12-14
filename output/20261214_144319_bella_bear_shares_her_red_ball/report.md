@@ -3,35 +3,35 @@
 ## Story Information
 
 Title:
-Max Monkey's Shiny Secret Path
+Bella Bear Shares Her Red Ball
 
 Subtitle:
-A brave journey into the jungle!
+Bella learns how sharing makes playtime fun
 
 Theme:
-Magic Forest
+Sharing Toys
 
 Moral:
-Trying new things helps us feel confident and brave.
+Sharing toys brings joy to friends
 
 Reading Time:
 2 minutes
 
 Target Age:
-3-6
+4-7
 
 ---
 
 ## Character
 
 Name:
-Max Monkey
+Bella Bear
 
 Species:
-Monkey
+Bear
 
 Personality:
-Adventurous, Playful, Energetic, Curious
+Kind, Helpful, Gentle, Patient
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-209
+207
 
 Generated:
-2026-11-20 07:39:34
+2026-12-14 14:43:48
 
 ---
 
