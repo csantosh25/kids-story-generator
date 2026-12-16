@@ -3,16 +3,16 @@
 ## Story Information
 
 Title:
-Penny Penguin Shares Sweet Berries
+Luna Owl Finds the Colors of Blossom Meadow
 
 Subtitle:
-Learning Good Manners with Penny
+A bright Wednesday color adventure
 
 Theme:
-Good Manners
+Colors
 
 Moral:
-Good manners like 'please' and 'thank you' make everyone happy.
+Looking closely helps us see the beauty all around us.
 
 Reading Time:
 2 minutes
@@ -25,26 +25,26 @@ Target Age:
 ## Character
 
 Name:
-Penny Penguin
+Luna Owl
 
 Species:
-Penguin
+Owl
 
 Personality:
-Healthy, Sporty, Cheerful, Helpful
+Wise, Curious, Calm, Encouraging
 
 ---
 
 ## Statistics
 
 Slides:
-5
+4
 
 Total Words:
-244
+138
 
 Generated:
-2026-11-21 07:35:47
+2026-12-16 11:53:03
 
 ---
 

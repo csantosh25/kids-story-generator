@@ -1,0 +1,109 @@
+{
+    "story_info": {
+        "title": "Luna Owl Finds the Colors of Blossom Meadow",
+        "subtitle": "A bright Wednesday color adventure",
+        "theme": "Colors",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Looking closely helps us see the beauty all around us."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Luna Owl",
+            "species": "Owl",
+            "appearance": "Luna is a small owl with soft lavender-grey feathers, big round golden eyes, and two tufted feathers above her head like little eyebrows. Her wings have a gentle speckled pattern.",
+            "personality": "Wise, Curious, Calm, Encouraging"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital illustration of Luna Owl, a small owl with soft lavender-grey feathers and big round golden eyes, looking at bright colorful flowers in a sunny meadow. Soft cinematic lighting, pastel colors, children's book style, vertical composition.",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Blossom Meadow on a sunny afternoon",
+        "visual_action": "Luna Owl looks at bright flowers with wide golden eyes",
+        "visual_object": "colorful meadow flowers",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "A Sunny Wednesday in Blossom Meadow",
+            "text": "Luna Owl sits on a branch in Blossom Meadow. The afternoon sun feels warm and nice. Luna opens her big golden eyes. She wants to see all the colors today. What colors can she find?",
+            "background_color": "#FFF3E0",
+            "visual_theme": "meadow",
+            "icon": "flower",
+            "speaker_notes": "Introduce Luna and her bright daytime adventure."
+        },
+        {
+            "page": 2,
+            "title": "Red and Yellow",
+            "text": "Luna flies down to the soft grass. She looks at a bush. Red berries shine in the light. Next to them grow bright yellow daisies. Luna smiles. Red and yellow are fun to see!",
+            "background_color": "#FFF9C4",
+            "visual_theme": "flowers",
+            "icon": "sparkle",
+            "speaker_notes": "Point out the red and yellow colors."
+        },
+        {
+            "page": 3,
+            "title": "Blue and Green",
+            "text": "Luna looks up at the sky. The sky is a big blue blanket. Then she looks down at the grass. The leaves are soft and green. Luna flaps her soft speckled wings. She loves these calm colors.",
+            "background_color": "#E3F2FD",
+            "visual_theme": "sky",
+            "icon": "tree",
+            "speaker_notes": "Show the blue sky and green grass."
+        },
+        {
+            "page": 4,
+            "title": "A Rainbow of Joy",
+            "text": "Luna counts all the colors on her fingers. Red, yellow, blue, and green. The world is full of bright things. Luna feels very happy. She knows every question opens a new adventure.",
+            "background_color": "#F3E5F5",
+            "visual_theme": "rainbow",
+            "icon": "sparkle",
+            "speaker_notes": "Bring all the colors together happily."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Luna Owl on a bright color adventure in Blossom Meadow! 🌸✨ Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#LunaOwl",
+            "#KidsStories",
+            "#LearningColors",
+            "#Parenting"
+        ]
+    },
+    "email": {
+        "subject": "Luna Owl's Color Adventure in Blossom Meadow",
+        "preview": "Discover red, yellow, blue, and green with Luna Owl in today's story!"
+    },
+    "youtube": {
+        "title": "Luna Owl Finds the Colors of Blossom Meadow",
+        "description": "Join Luna Owl for a fun daytime color adventure in Blossom Meadow. Perfect for young children learning about colors.",
+        "keywords": [
+            "Luna Owl",
+            "Wonderwood Valley",
+            "learning colors",
+            "kids stories",
+            "childrens book"
+        ]
+    },
+    "publishing": {
+        "hook": "Can your little one spot all the bright colors in Blossom Meadow with Luna?",
+        "instagram_caption_short": "Join Luna Owl on a sunny afternoon in Blossom Meadow! Help your child spot red, yellow, blue, and green in this fun learning story. Save this story for your next reading time.",
+        "instagram_caption_long": "Wednesday is a wonderful day for discovery in Wonderwood Valley! Join Luna Owl as she flies down to Blossom Meadow to explore the bright colors all around her. From red berries and yellow daisies to the blue sky and green grass, little ones will love spotting familiar colors with their favorite feathered friend. A warm and cheerful afternoon adventure that encourages curiosity and joyful learning!\n\n📚 Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#LunaOwl",
+            "#KidsStories",
+            "#LearningColors",
+            "#Parenting"
+        ],
+        "first_comment": "What is your little one's favorite color today? Tell us below! 💛",
+        "alt_text": "Luna Owl with soft lavender-grey feathers and round golden eyes looking at colorful flowers in a sunny meadow.",
+        "call_to_action": "Save",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "What is your favorite color that we can find in our room right now?"
+    }
+}

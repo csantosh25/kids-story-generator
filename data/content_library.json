@@ -1,33 +1,5 @@
 [
     {
-        "content_id": "KS-000056",
-        "created_date": "2026-11-21",
-        "status": "completed",
-        "title": "Penny Penguin Shares Sweet Berries",
-        "theme": "Good Manners",
-        "character": {
-            "name": "Penny Penguin",
-            "species": "Penguin"
-        },
-        "folder": "output/20261121_073525_penny_penguin_shares_sweet_berries",
-        "instagram": {
-            "posted": true,
-            "post_url": ""
-        },
-        "pinterest": {
-            "posted": false,
-            "pin_url": ""
-        },
-        "reel": {
-            "generated": false,
-            "video": ""
-        },
-        "youtube": {
-            "posted": false,
-            "url": ""
-        }
-    },
-    {
         "content_id": "KS-000057",
         "created_date": "2026-11-24",
         "status": "completed",
@@ -262,6 +234,34 @@
             "species": "Bear"
         },
         "folder": "output/20261214_144319_bella_bear_shares_her_red_ball",
+        "instagram": {
+            "posted": true,
+            "post_url": ""
+        },
+        "pinterest": {
+            "posted": false,
+            "pin_url": ""
+        },
+        "reel": {
+            "generated": false,
+            "video": ""
+        },
+        "youtube": {
+            "posted": false,
+            "url": ""
+        }
+    },
+    {
+        "content_id": "KS-000066",
+        "created_date": "2026-12-16",
+        "status": "completed",
+        "title": "Luna Owl Finds the Colors of Blossom Meadow",
+        "theme": "Colors",
+        "character": {
+            "name": "Luna Owl",
+            "species": "Owl"
+        },
+        "folder": "output/20261216_115242_luna_owl_finds_the_colors_of_blossom_meadow",
         "instagram": {
             "posted": true,
             "post_url": ""
