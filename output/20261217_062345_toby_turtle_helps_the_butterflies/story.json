@@ -1,0 +1,118 @@
+{
+    "story_info": {
+        "title": "Toby Turtle Helps the Butterflies",
+        "subtitle": "A gentle day at Crystal Lake",
+        "theme": "Butterflies",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Love and protect nature"
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Toby Turtle",
+            "species": "Sea Turtle",
+            "appearance": "Toby is a young sea turtle with a rounded teal-green shell patterned in soft swirls, gentle brown eyes, and smooth blue-green flippers. He has a calm, unhurried expression.",
+            "personality": "Patient, Thoughtful, Nature Lover, Calm"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D style, a young sea turtle with a teal-green shell and blue-green flippers looking at colorful butterflies near a calm blue lake, soft pastel lighting, warm and cheerful mood, children book illustration, vertical composition",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Crystal Lake shore",
+        "visual_action": "Toby Turtle looks at colorful butterflies",
+        "visual_object": "colorful flowers",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "A Sunny Day",
+            "text": "Toby Turtle went to Crystal Lake. The sun was warm and bright. Toby smiled. He loved his home. Soft green grass grew near the water. Many flowers bloomed there. It was a good day to walk.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "lake",
+            "icon": "water",
+            "speaker_notes": "Introduce Toby Turtle at Crystal Lake."
+        },
+        {
+            "page": 2,
+            "title": "The Butterflies",
+            "text": "Toby saw some bright wings. Yellow and blue butterflies flew past. They landed on pink flowers. Toby stopped to watch. The little bugs danced in the air. Toby moved slowly so he would not scare them.",
+            "background_color": "#E2F0D9",
+            "visual_theme": "meadow",
+            "icon": "bug",
+            "speaker_notes": "Toby spots the butterflies."
+        },
+        {
+            "page": 3,
+            "title": "A Small Problem",
+            "text": "A big dry branch fell down. It blocked the flowers. The butterflies could not reach their food. Toby saw the trouble. He wanted to help his tiny friends. He walked closer to the branch.",
+            "background_color": "#FFF2CC",
+            "visual_theme": "branch",
+            "icon": "tree",
+            "speaker_notes": "A branch blocks the flowers."
+        },
+        {
+            "page": 4,
+            "title": "A Kind Help",
+            "text": "Toby used his strong flippers. He pushed the heavy branch away. It rolled onto the soft grass. The pink flowers were free again. Toby worked with care. He made sure no plants broke.",
+            "background_color": "#D5E8D4",
+            "visual_theme": "grass",
+            "icon": "leaf",
+            "speaker_notes": "Toby moves the branch."
+        },
+        {
+            "page": 5,
+            "title": "Happy Friends",
+            "text": "The butterflies flew back to the flowers. They flapped their wings with joy. Toby rested on the green grass. He felt happy inside. Protecting nature was a good thing to do. Slow and steady discovers wonders.",
+            "background_color": "#DAE8FC",
+            "visual_theme": "sunset",
+            "icon": "heart",
+            "speaker_notes": "Happy ending with the butterflies."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Toby Turtle at Crystal Lake as he helps his butterfly friends. A warm story about loving nature.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#TobyTurtle",
+            "#NatureLovers",
+            "#Butterflies",
+            "#KidsStories"
+        ]
+    },
+    "email": {
+        "subject": "Toby Turtle Helps the Butterflies",
+        "preview": "Read our newest Wonderwood Valley story with your little one today."
+    },
+    "youtube": {
+        "title": "Toby Turtle Helps the Butterflies | Wonderwood Valley Stories",
+        "description": "Join Toby Turtle in Wonderwood Valley for a gentle afternoon adventure at Crystal Lake.",
+        "keywords": [
+            "Toby Turtle",
+            "butterflies",
+            "Wonderwood Valley",
+            "nature story for kids",
+            "children story"
+        ]
+    },
+    "publishing": {
+        "hook": "Can a slow and steady turtle help a busy butterfly?",
+        "instagram_caption_short": "Join Toby Turtle at Crystal Lake today! He meets some lovely butterflies and helps them reach their favorite flowers. Save this story for your next reading time.",
+        "instagram_caption_long": "Wonderwood Valley is full of tiny wonders! Today, Toby Turtle takes a slow walk by Crystal Lake and meets some colorful butterflies. When a fallen branch blocks their flowers, Toby uses his calm patience to help out. A sweet story about taking care of nature.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#TobyTurtle",
+            "#NatureLovers",
+            "#Butterflies",
+            "#KidsStories"
+        ],
+        "first_comment": "What is your little one's favorite thing to see in nature?",
+        "alt_text": "Toby Turtle looking at colorful butterflies near Crystal Lake in a 3D Pixar style illustration.",
+        "call_to_action": "Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "How did Toby help the butterflies today?"
+    }
+}

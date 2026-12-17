@@ -3,35 +3,35 @@
 ## Story Information
 
 Title:
-Oliver and Pip's Berry Quest
+Toby Turtle Helps the Butterflies
 
 Subtitle:
-Friends work together to reach sweet treats!
+A gentle day at Crystal Lake
 
 Theme:
-Working Together
+Butterflies
 
 Moral:
-Friends help each other solve problems.
+Love and protect nature
 
 Reading Time:
 2 minutes
 
 Target Age:
-3-6
+4-7
 
 ---
 
 ## Character
 
 Name:
-Oliver Fox
+Toby Turtle
 
 Species:
-Fox
+Sea Turtle
 
 Personality:
-Funny, Creative, Friendly, Brave
+Patient, Thoughtful, Nature Lover, Calm
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-260
+175
 
 Generated:
-2026-11-24 10:16:50
+2026-12-17 06:24:13
 
 ---
 

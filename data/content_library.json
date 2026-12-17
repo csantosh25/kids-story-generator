@@ -1,33 +1,5 @@
 [
     {
-        "content_id": "KS-000057",
-        "created_date": "2026-11-24",
-        "status": "completed",
-        "title": "Oliver and Pip's Berry Quest",
-        "theme": "Working Together",
-        "character": {
-            "name": "Oliver Fox",
-            "species": "Fox"
-        },
-        "folder": "output/20261124_101619_oliver_and_pip_s_berry_quest",
-        "instagram": {
-            "posted": true,
-            "post_url": ""
-        },
-        "pinterest": {
-            "posted": false,
-            "pin_url": ""
-        },
-        "reel": {
-            "generated": false,
-            "video": ""
-        },
-        "youtube": {
-            "posted": false,
-            "url": ""
-        }
-    },
-    {
         "content_id": "KS-000058",
         "created_date": "2026-11-27",
         "status": "completed",
@@ -262,6 +234,34 @@
             "species": "Owl"
         },
         "folder": "output/20261216_115242_luna_owl_finds_the_colors_of_blossom_meadow",
+        "instagram": {
+            "posted": true,
+            "post_url": ""
+        },
+        "pinterest": {
+            "posted": false,
+            "pin_url": ""
+        },
+        "reel": {
+            "generated": false,
+            "video": ""
+        },
+        "youtube": {
+            "posted": false,
+            "url": ""
+        }
+    },
+    {
+        "content_id": "KS-000067",
+        "created_date": "2026-12-17",
+        "status": "completed",
+        "title": "Toby Turtle Helps the Butterflies",
+        "theme": "Butterflies",
+        "character": {
+            "name": "Toby Turtle",
+            "species": "Sea Turtle"
+        },
+        "folder": "output/20261217_062345_toby_turtle_helps_the_butterflies",
         "instagram": {
             "posted": true,
             "post_url": ""
