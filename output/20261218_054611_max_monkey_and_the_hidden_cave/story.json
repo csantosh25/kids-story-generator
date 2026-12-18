@@ -1,0 +1,118 @@
+{
+    "story_info": {
+        "title": "Max Monkey and the Hidden Cave",
+        "subtitle": "A Fun Quest in Adventure Jungle",
+        "theme": "Hidden Cave",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "You can do hard things when you try your best."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Max Monkey",
+            "species": "Monkey",
+            "appearance": "Max is a small, energetic monkey with soft brown fur, a lighter tan face and belly, big curious eyes, and a long curling tail. He has an eager, wide-open smile.",
+            "personality": "Adventurous, Playful, Energetic, Curious"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar style 3D illustration of Max Monkey with soft brown fur and a long curling tail standing in Adventure Jungle looking at a hidden cave entrance with a wide smile, warm cinematic lighting, pastel colors, vertical composition",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Adventure Jungle",
+        "visual_action": "Max Monkey looks at a hidden cave in the jungle.",
+        "visual_object": "vine leaves",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "The Big Jungle Day",
+            "text": "Max Monkey played in Adventure Jungle on a bright Friday morning. He swung from a tall green tree. His long tail curled behind him. Max loved to run and jump. Today he wanted to find something new. Adventure is waiting, said Max with a big smile.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "jungle",
+            "icon": "tree",
+            "speaker_notes": "Introduce Max playing in the jungle on Friday morning."
+        },
+        {
+            "page": 2,
+            "title": "The Secret Vines",
+            "text": "Max stopped near a big grey rock. He saw many green vines hanging down. Behind the vines was a dark space. Max felt his heart beat fast. He wanted to know what was inside. He pushed the green leaves away with his small hands. A hidden cave was right there.",
+            "background_color": "#FFF2CC",
+            "visual_theme": "cave",
+            "icon": "sparkle",
+            "speaker_notes": "Max finds the hidden cave behind the vines."
+        },
+        {
+            "page": 3,
+            "title": "A Little Worry",
+            "text": "The cave looked very dark inside. Max felt a little scared to go in. He stopped at the door. He took a deep breath. Max wanted to be brave today. He looked at his feet and then smiled. I can do this, said Max out loud to himself.",
+            "background_color": "#D5E8D4",
+            "visual_theme": "rock",
+            "icon": "shield",
+            "speaker_notes": "Max overcomes his fear and feels confident."
+        },
+        {
+            "page": 4,
+            "title": "The Shiny Stones",
+            "text": "Max took one step inside the cool cave. He blinked his big eyes. Bright blue stones shone on the cave walls. They lit up the dark room like little stars. Max jumped up and down with joy. He found a secret treasure all by himself.",
+            "background_color": "#E1D5E7",
+            "visual_theme": "crystals",
+            "icon": "gem",
+            "speaker_notes": "Max explores the cave and finds shiny stones."
+        },
+        {
+            "page": 5,
+            "title": "A Happy Monkey",
+            "text": "Max ran back out into the warm jungle sun. He felt so proud of his big adventure. Being brave made him feel very strong. He sat down on a soft green branch to rest. Max smiled a happy smile. Today was a very good day.",
+            "background_color": "#DAE8FC",
+            "visual_theme": "sun",
+            "icon": "smile",
+            "speaker_notes": "Max finishes his adventure feeling happy and proud."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Max Monkey on a brave adventure to find a hidden cave in Adventure Jungle!",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#MaxMonkey",
+            "#KidsStories",
+            "#Confidence",
+            "#AdventureJungle"
+        ]
+    },
+    "email": {
+        "subject": "Max Monkey finds a hidden cave!",
+        "preview": "Read today's exciting adventure about building confidence with Max Monkey."
+    },
+    "youtube": {
+        "title": "Max Monkey and the Hidden Cave | Wonderwood Valley Stories",
+        "description": "Join Max Monkey in Adventure Jungle as he finds a hidden cave and learns to be brave. A warm story for kids.",
+        "keywords": [
+            "Max Monkey",
+            "Wonderwood Valley",
+            "children story",
+            "hidden cave",
+            "confidence"
+        ]
+    },
+    "publishing": {
+        "hook": "What is hiding behind the green vines in Adventure Jungle?",
+        "instagram_caption_short": "Max Monkey finds a secret cave today! Join his fun quest in Adventure Jungle and see how he builds his confidence. Save this story for your next reading time.",
+        "instagram_caption_long": "Friday adventures are the best in Wonderwood Valley! Today, Max Monkey swings through Adventure Jungle and discovers a mysterious hidden cave behind some green vines. At first, he feels a little scared of the dark, but Max takes a deep breath and finds his courage. Inside, he discovers shiny blue stones that light up the room! This sweet story helps children build confidence and feel brave when trying new things. Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#MaxMonkey",
+            "#KidsStories",
+            "#Confidence",
+            "#AdventureJungle"
+        ],
+        "first_comment": "Would your little one be brave enough to step inside a hidden cave?",
+        "alt_text": "Max Monkey with brown fur and a big smile looking at a hidden cave in Adventure Jungle.",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "What is one brave thing you did today?"
+    }
+}

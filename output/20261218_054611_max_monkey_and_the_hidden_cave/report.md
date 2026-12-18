@@ -3,22 +3,22 @@
 ## Story Information
 
 Title:
-Max's Sparkle Tree Hunt
+Max Monkey and the Hidden Cave
 
 Subtitle:
-A brave jungle adventure
+A Fun Quest in Adventure Jungle
 
 Theme:
-Treasure Hunt
+Hidden Cave
 
 Moral:
-Being brave helps you find wonderful things.
+You can do hard things when you try your best.
 
 Reading Time:
 2 minutes
 
 Target Age:
-3-6
+4-7
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-216
+234
 
 Generated:
-2026-11-27 08:56:50
+2026-12-18 05:46:36
 
 ---
 
