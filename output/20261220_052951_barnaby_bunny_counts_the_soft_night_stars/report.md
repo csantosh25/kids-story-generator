@@ -3,16 +3,16 @@
 ## Story Information
 
 Title:
-Penny Penguin's Veggie Faces
+Barnaby Bunny Counts the Soft Night Stars
 
 Subtitle:
-Making vegetables fun to eat!
+A calm bedtime story about stars
 
 Theme:
-Eating Vegetables
+Stars
 
 Moral:
-Eating healthy vegetables can be fun and makes us strong.
+Quiet moments help us rest for a new day.
 
 Reading Time:
 2 minutes
@@ -25,26 +25,26 @@ Target Age:
 ## Character
 
 Name:
-Penny Penguin
+Barnaby Bunny
 
 Species:
-Penguin
+Rabbit
 
 Personality:
-Healthy, Sporty, Cheerful, Helpful
+Gentle, Sleepy, Kind, Imaginative
 
 ---
 
 ## Statistics
 
 Slides:
-5
+4
 
 Total Words:
-238
+136
 
 Generated:
-2026-11-28 08:17:53
+2026-12-20 05:30:12
 
 ---
 

@@ -1,0 +1,109 @@
+{
+    "story_info": {
+        "title": "Barnaby Bunny Counts the Soft Night Stars",
+        "subtitle": "A calm bedtime story about stars",
+        "theme": "Stars",
+        "target_age": "3-6",
+        "reading_time": "2 minutes",
+        "moral": "Quiet moments help us rest for a new day."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Barnaby Bunny",
+            "species": "Rabbit",
+            "appearance": "Barnaby is a small, soft grey-and-white bunny with long floppy ears, round sleepy eyes, and a little pink nose. He has a plush, huggable, storybook-soft look.",
+            "personality": "Gentle, Sleepy, Kind, Imaginative"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital illustration of a small soft grey-and-white bunny with long floppy ears and round sleepy eyes sitting in a soft grass field looking up at bright glowing stars in a night sky, pastel colors, soft cinematic lighting, vertical composition, children book style",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Moonlight Meadow at night",
+        "visual_action": "Barnaby Bunny sits quietly and looks up at the bright night stars",
+        "visual_object": "soft glowing star",
+        "mood": "calm and comforting"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "The Quiet Meadow",
+            "text": "The sun goes down in Moonlight Meadow. The sky turns dark and deep blue. Barnaby Bunny sits on the soft green grass. He wiggles his long floppy ears. He takes a long and slow breath.",
+            "background_color": "#E6EEF8",
+            "visual_theme": "night",
+            "icon": "moon",
+            "speaker_notes": "Read this part slowly with a soft voice to set a calm mood."
+        },
+        {
+            "page": 2,
+            "title": "The First Little Star",
+            "text": "Barnaby looks up at the wide night sky. One bright star blinks hello. Then another star pops out. Barnaby gives a sleepy smile. His little pink nose gives a gentle twitch.",
+            "background_color": "#E6EEF8",
+            "visual_theme": "night",
+            "icon": "star",
+            "speaker_notes": "Ask the child to point up at the imaginary stars."
+        },
+        {
+            "page": 3,
+            "title": "Counting the Lights",
+            "text": "Barnaby counts the soft lights above him. One, two, three bright stars shine down. They look like tiny lamps in the sky. They do not make a sound. Everything is very still and quiet.",
+            "background_color": "#E6EEF8",
+            "visual_theme": "night",
+            "icon": "sparkle",
+            "speaker_notes": "Count slowly with your fingers together."
+        },
+        {
+            "page": 4,
+            "title": "A Cozy Rest",
+            "text": "Barnaby feels his eyelids grow heavy. His paws feel warm and very soft. He curls up tight in the cool grass. The stars watch over him with a warm glow. Sweet dreams begin with a smile!",
+            "background_color": "#E6EEF8",
+            "visual_theme": "night",
+            "icon": "bed",
+            "speaker_notes": "Use your softest bedtime voice to finish the story."
+        }
+    ],
+    "instagram": {
+        "caption": "Help your little one wind down for sleep with Barnaby Bunny as he counts the soft stars in Moonlight Meadow. A gentle bedtime story to help children relax before sleep.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BarnabyBunny",
+            "#BedtimeStories",
+            "#KidsSleep",
+            "#WonderwoodValley"
+        ]
+    },
+    "email": {
+        "subject": "Barnaby Bunny Counts the Soft Night Stars",
+        "preview": "Help your child relax before sleep with Barnaby Bunny's gentle star story."
+    },
+    "youtube": {
+        "title": "Barnaby Bunny Counts the Soft Night Stars | Bedtime Story for Kids",
+        "description": "Join Barnaby Bunny in Moonlight Meadow as he watches the quiet night stars and relaxes before sleep. A warm and calming bedtime story for children aged 3 to 6 years old.",
+        "keywords": [
+            "bedtime story",
+            "barnaby bunny",
+            "kids stories",
+            "relax before sleep",
+            "wonderwood valley"
+        ]
+    },
+    "publishing": {
+        "hook": "Can your little one count the glowing stars with Barnaby Bunny?",
+        "instagram_caption_short": "Help your child wind down tonight! Join Barnaby Bunny in Moonlight Meadow as he counts the soft night stars. A calm bedtime story for sweet dreams. 🌙 Save this for tonight.",
+        "instagram_caption_long": "Sunday nights call for extra cozy moments. Join our soft friend Barnaby Bunny in Moonlight Meadow as he watches the bright stars twinkle in the quiet night sky. This gentle bedtime story helps little ones slow down, relax their minds, and get ready for a calm night of rest. Perfect for children aged 3 to 6.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BarnabyBunny",
+            "#BedtimeStories",
+            "#KidsSleep",
+            "#WonderwoodValley"
+        ],
+        "first_comment": "How many stars did your little one count tonight? Let us know below!",
+        "alt_text": "Barnaby Bunny the grey and white rabbit sitting in Moonlight Meadow looking at glowing stars in the night sky",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "What is your favorite thing to look at outside before you go to sleep?"
+    }
+}
