@@ -1,0 +1,109 @@
+{
+    "story_info": {
+        "title": "Penny Penguin Brushes Her Beak",
+        "subtitle": "A bright Saturday morning habit",
+        "theme": "Brushing Teeth",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Healthy habits make every day fun!"
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Penny Penguin",
+            "species": "Penguin",
+            "appearance": "Penny is a small round penguin with glossy black-and-white feathers, a bright orange beak, and orange webbed feet. She has rosy cheeks and a cheerful, energetic stance.",
+            "personality": "Healthy, Sporty, Cheerful, Helpful"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital illustration of a small round penguin with glossy black-and-white feathers, a bright orange beak, and orange webbed feet standing proudly in a bathroom holding a toothbrush with a warm cheerful smile, soft cinematic pastel lighting, vertical composition, children's book style",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "a bright snowy bathroom",
+        "visual_action": "Penny holds up her toothbrush with a big smile",
+        "visual_object": "a blue toothbrush",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "A Sunny Morning",
+            "text": "Saturday morning is here. Penny Penguin wakes up with a big stretch. The sun shines on Snowy Shores. Penny has a busy day ahead. She wants her teeth to feel clean and strong.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "morning",
+            "icon": "sun",
+            "speaker_notes": "Introduce Penny waking up on a sunny Saturday morning."
+        },
+        {
+            "page": 2,
+            "title": "Time for Brushing",
+            "text": "Penny runs to the bathroom. She picks up her blue toothbrush. She puts a dot of mint paste on it. Healthy habits make every day fun! Penny is ready to brush.",
+            "background_color": "#E2F0D9",
+            "visual_theme": "bathroom",
+            "icon": "sparkle",
+            "speaker_notes": "Show Penny getting her toothbrush ready."
+        },
+        {
+            "page": 3,
+            "title": "Up and Down",
+            "text": "Penny brushes her top teeth. Then she brushes her bottom teeth. She goes round and round. Little bubbles pop all around her beak. Penny makes sure every tooth is clean.",
+            "background_color": "#FFF2CC",
+            "visual_theme": "bubbles",
+            "icon": "smile",
+            "speaker_notes": "Penny brushing her teeth with fun bubbles."
+        },
+        {
+            "page": 4,
+            "title": "A Bright Smile",
+            "text": "Penny rinses her beak with fresh water. She looks in the mirror. Her beak shines bright white. She feels so fresh and happy. Now she is ready to play outside with her friends.",
+            "background_color": "#D5E8D4",
+            "visual_theme": "mirror",
+            "icon": "water",
+            "speaker_notes": "Penny rinsing and showing her clean, bright smile."
+        }
+    ],
+    "instagram": {
+        "caption": "Saturday mornings are for fun and healthy habits! Join Penny Penguin as she shows how she keeps her beak clean and bright. 🐧✨ Save this story for your next reading time!",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#PennyPenguin",
+            "#HealthyHabits",
+            "#KidsStories",
+            "#BrushingTeeth"
+        ]
+    },
+    "email": {
+        "subject": "Penny Penguin's Bright Saturday Morning",
+        "preview": "Help your little one learn good brushing habits with Penny Penguin."
+    },
+    "youtube": {
+        "title": "Penny Penguin Brushes Her Beak | Wonderwood Valley Stories",
+        "description": "Join Penny Penguin on Snowy Shores as she learns how to brush her teeth and keep a bright, healthy smile on Saturday morning.",
+        "keywords": [
+            "Penny Penguin",
+            "Wonderwood Valley",
+            "healthy habits",
+            "brushing teeth kids story",
+            "kindergarten stories"
+        ]
+    },
+    "publishing": {
+        "hook": "Does your little one love brushing their teeth? Penny Penguin does!",
+        "instagram_caption_short": "Saturday morning is here! Join Penny Penguin as she brushes her beak and gets ready for a fun day. Healthy habits make every day fun! 🐧✨",
+        "instagram_caption_long": "Saturday morning is here in Snowy Shores! Penny Penguin wakes up ready for a fun day of play. Before she goes outside, she knows just what to do. She grabs her blue toothbrush, adds a dot of mint paste, and brushes round and round. Her beak shines bright and clean! Join Penny as she learns that healthy habits make every day fun.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#PennyPenguin",
+            "#HealthyHabits",
+            "#KidsStories",
+            "#BrushingTeeth"
+        ],
+        "first_comment": "What colour is your toothbrush? Tell us below! 👇",
+        "alt_text": "A small round penguin holding a blue toothbrush with a bright smile in a snowy bathroom.",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "Can you show me how you brush your teeth just like Penny?"
+    }
+}

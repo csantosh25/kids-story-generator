@@ -3,16 +3,16 @@
 ## Story Information
 
 Title:
-Oliver Fox Listens to Pip
+Penny Penguin Brushes Her Beak
 
 Subtitle:
-A story about listening to friends
+A bright Saturday morning habit
 
 Theme:
-Listening
+Brushing Teeth
 
 Moral:
-Listening carefully helps our friends feel happy and cared for.
+Healthy habits make every day fun!
 
 Reading Time:
 2 minutes
@@ -25,26 +25,26 @@ Target Age:
 ## Character
 
 Name:
-Oliver Fox
+Penny Penguin
 
 Species:
-Fox
+Penguin
 
 Personality:
-Funny, Creative, Friendly, Brave
+Healthy, Sporty, Cheerful, Helpful
 
 ---
 
 ## Statistics
 
 Slides:
-5
+4
 
 Total Words:
-354
+127
 
 Generated:
-2026-12-01 16:29:49
+2026-12-26 06:28:28
 
 ---
 
