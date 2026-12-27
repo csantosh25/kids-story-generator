@@ -1,0 +1,118 @@
+{
+    "story_info": {
+        "title": "Barnaby Bunny Makes A Soft Star Pillow",
+        "subtitle": "A cozy Sunday bedtime story to relax before sleep",
+        "theme": "Dream Adventures",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Calming thoughts and soft things help us get ready for sleep."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Barnaby Bunny",
+            "species": "Rabbit",
+            "appearance": "Barnaby is a small, soft grey-and-white bunny with long floppy ears, round sleepy eyes, and a little pink nose. He has a plush, huggable, storybook-soft look.",
+            "personality": "Gentle, Sleepy, Kind, Imaginative"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital art of Barnaby Bunny sitting in Moonlight Meadow holding a soft star pillow, warm cinematic lighting, pastel colors, children's book illustration, vertical composition",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Moonlight Meadow",
+        "visual_action": "Barnaby Bunny holds a soft star pillow",
+        "visual_object": "soft star pillow",
+        "mood": "calm and comforting"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "A Quiet Sunday Evening",
+            "text": "The sun went down in Moonlight Meadow. The sky turned a soft dark blue. Little stars started to blink. Barnaby Bunny felt very sleepy. He sat on his cozy grass bed. His long floppy ears rested on his furry shoulders. He wanted to feel extra cozy before sleep. He closed his round sleepy eyes and thought about making a soft star pillow.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "night",
+            "icon": "moon",
+            "speaker_notes": "Barnaby Bunny gets ready for a calm Sunday night."
+        },
+        {
+            "page": 2,
+            "title": "Finding Soft Cloud Wool",
+            "text": "Barnaby Bunny got up and walked slowly in the meadow. He needed soft things to make his special pillow. He looked near the big green bush. He found some fluffy white cloud wool on the grass. He picked it up with his paws. It felt as soft as cotton candy. Barnaby smiled a sweet sleepy smile. He put the wool inside his little cloth bag.",
+            "background_color": "#E9F0FD",
+            "visual_theme": "meadow",
+            "icon": "sparkle",
+            "speaker_notes": "Barnaby collects soft wool for his pillow."
+        },
+        {
+            "page": 3,
+            "title": "Adding A Shiny Silver Thread",
+            "text": "Next, Barnaby Bunny walked to the silver pond. The water shined under the pale moon. A friendly firefly flew down to help him. The bug gave Barnaby a bright silver thread. Barnaby took the thread and said thank you. He sat down by a sweet flower. He began to sew the fluffy wool together with the shiny thread. His little pink nose twitched with care.",
+            "background_color": "#FDEED9",
+            "visual_theme": "lake",
+            "icon": "star",
+            "speaker_notes": "Barnaby adds a shiny thread to his project."
+        },
+        {
+            "page": 4,
+            "title": "The Star Pillow Is Ready",
+            "text": "Barnaby Bunny pulled the silver thread tight. His sewing was all done. He held up his brand new star pillow. It glowed with a warm yellow light. It looked just like a friendly little star from the sky. Barnaby held the pillow close to his furry chest. It felt warm and very soft. He gave it a big gentle hug and felt very happy inside.",
+            "background_color": "#E9FDEF",
+            "visual_theme": "night",
+            "icon": "star",
+            "speaker_notes": "The soft star pillow is finally finished."
+        },
+        {
+            "page": 5,
+            "title": "Sweet Dreams Begin",
+            "text": "Barnaby Bunny laid down on his cozy grass bed. He put his new star pillow right under his head. The soft light made his room feel safe and warm. He closed his sleepy eyes and let out a long, quiet sigh. He felt calm, happy, and ready for rest. Sweet dreams begin with a smile, whispered Barnaby as he drifted off to sleep.",
+            "background_color": "#F0E9FD",
+            "visual_theme": "night",
+            "icon": "moon",
+            "speaker_notes": "Barnaby goes to sleep with his star pillow."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Barnaby Bunny as he makes a soft star pillow in Moonlight Meadow. A warm and calming Sunday bedtime story to help your little one relax before sleep.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BarnabyBunny",
+            "#BedtimeStories",
+            "#RelaxBeforeSleep",
+            "#KidsBooks"
+        ]
+    },
+    "email": {
+        "subject": "Barnaby Bunny's Soft Star Pillow 🌙",
+        "preview": "Read our cozy Sunday bedtime story to help your child relax before sleep."
+    },
+    "youtube": {
+        "title": "Barnaby Bunny Makes A Soft Star Pillow | Sunday Bedtime Story",
+        "description": "Join Barnaby Bunny in Moonlight Meadow as he makes a soft star pillow to relax before sleep. A gentle and calming story for kids.",
+        "keywords": [
+            "bedtime story",
+            "Barnaby Bunny",
+            "relax before sleep",
+            "kids stories",
+            "Sunday story"
+        ]
+    },
+    "publishing": {
+        "hook": "How does Barnaby Bunny get ready for a calm night of sleep?",
+        "instagram_caption_short": "Join Barnaby Bunny as he makes a soft star pillow in Moonlight Meadow. A warm and calming Sunday bedtime story to help your little one relax before sleep. Save this for tonight!",
+        "instagram_caption_long": "Sunday nights are made for slowing down and getting cozy. In tonight's gentle story, Barnaby Bunny wants to feel extra comfortable before rest. Follow along as he gathers fluffy cloud wool and a bright silver thread by the pond to make his very own soft star pillow. With warm glowing light and a quiet heart, Barnaby shows us how nice it is to feel safe and calm before sleep. Perfect for winding down after a busy weekend. Sweet dreams begin with a smile!",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BarnabyBunny",
+            "#BedtimeStories",
+            "#RelaxBeforeSleep",
+            "#KidsBooks"
+        ],
+        "first_comment": "What is your child's favorite thing to cuddle with at bedtime? Tell us below! 💛",
+        "alt_text": "Barnaby Bunny holding a glowing star pillow in Moonlight Meadow under a night sky.",
+        "call_to_action": "Save → Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "What is something soft and cozy that helps you feel ready to sleep?"
+    }
+}

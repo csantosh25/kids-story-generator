@@ -3,48 +3,48 @@
 ## Story Information
 
 Title:
-Luna Owl Tests the Floating Leaf
+Barnaby Bunny Makes A Soft Star Pillow
 
 Subtitle:
-A Wednesday science adventure
+A cozy Sunday bedtime story to relax before sleep
 
 Theme:
-Science Experiments
+Dream Adventures
 
 Moral:
-Asking questions helps us learn new things.
+Calming thoughts and soft things help us get ready for sleep.
 
 Reading Time:
 2 minutes
 
 Target Age:
-3-6
+4-7
 
 ---
 
 ## Character
 
 Name:
-Luna Owl
+Barnaby Bunny
 
 Species:
-Owl
+Rabbit
 
 Personality:
-Wise, Curious, Calm, Encouraging
+Gentle, Sleepy, Kind, Imaginative
 
 ---
 
 ## Statistics
 
 Slides:
-4
+5
 
 Total Words:
-154
+320
 
 Generated:
-2026-12-02 21:54:13
+2026-12-27 06:19:21
 
 ---
 
