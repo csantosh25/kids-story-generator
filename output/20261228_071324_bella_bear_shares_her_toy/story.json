@@ -1,0 +1,125 @@
+{
+    "story_info": {
+        "title": "Bella Bear Shares Her Toy",
+        "subtitle": "A story about sharing with friends",
+        "theme": "Sharing Toys",
+        "target_age": "3-6",
+        "reading_time": "2 minutes",
+        "moral": "Sharing makes playtime much more fun for everyone."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Bella Bear",
+            "species": "Bear",
+            "appearance": "Bella is a small, round brown bear cub with soft honey-colored fur, warm dark eyes, and a gentle smile. She has a little cream-colored tummy patch and short rounded ears.",
+            "personality": "Kind, Helpful, Gentle, Patient"
+        },
+        "supporting_characters": [
+            {
+                "name": "Milo",
+                "species": "Rabbit",
+                "appearance": "A small white rabbit with long floppy ears, a pink nose, and a blue vest.",
+                "role": "Wants to play with the new toy car and learns how to share."
+            }
+        ]
+    },
+    "cover": {
+        "prompt": "Pixar-style 3D illustration of Bella Bear sharing a toy car with Milo the rabbit in Sunny Forest, warm cinematic lighting, pastel colors, children book style",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Sunny Forest",
+        "visual_action": "Bella Bear and Milo play together with a toy car",
+        "visual_object": "A shiny red toy car",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "A New Toy",
+            "text": "Bella Bear sat on the soft green grass in Sunny Forest. She held a shiny red toy car in her paws. It had four black wheels that rolled very fast. Bella loved her new toy so much. She smiled and pushed it across the path. Kind hearts make happy days!",
+            "background_color": "#FDE9D9",
+            "visual_theme": "forest",
+            "icon": "tree",
+            "speaker_notes": "Bella enjoys her new toy car in the forest."
+        },
+        {
+            "page": 2,
+            "title": "Milo Arrives",
+            "text": "Milo the rabbit hopped down the sunny path. He had long floppy ears and wore a blue vest. Milo stopped and looked at the red toy car. His eyes grew big with joy. He wanted to touch the wheels. Milo sat down near Bella and asked if he could play too.",
+            "background_color": "#E9F5DE",
+            "visual_theme": "forest",
+            "icon": "leaf",
+            "speaker_notes": "Milo the rabbit arrives and wants to play."
+        },
+        {
+            "page": 3,
+            "title": "A Little Problem",
+            "text": "Bella hugged the red toy car close to her cream tummy patch. She wanted to keep it all to herself. Her paws held on tight. Milo looked down at the grass and felt sad. Bella saw his sad face and remembered to be kind to her friends.",
+            "background_color": "#FEF3D9",
+            "visual_theme": "forest",
+            "icon": "heart",
+            "speaker_notes": "Bella holds on to the toy, and Milo feels sad."
+        },
+        {
+            "page": 4,
+            "title": "Sharing is Fun",
+            "text": "Bella opened her paws with a gentle smile. She held out the red toy car toward Milo. Here, we can take turns, Bella said in a soft voice. Milo looked up with a big smile. His long ears gave a happy wiggle.",
+            "background_color": "#E3F2FD",
+            "visual_theme": "forest",
+            "icon": "smile",
+            "speaker_notes": "Bella decides to share the toy car with Milo."
+        },
+        {
+            "page": 5,
+            "title": "Playing Together",
+            "text": "Bella pushed the red car across the grass to Milo. Milo caught the car and pushed it right back to Bella. They took turns and laughed all afternoon in the warm sunshine. Playing together was much more fun than playing alone.",
+            "background_color": "#FFF3E0",
+            "visual_theme": "forest",
+            "icon": "sun",
+            "speaker_notes": "Bella and Milo play happily together."
+        }
+    ],
+    "instagram": {
+        "caption": "Bella Bear learns that sharing toys makes playtime twice as fun! 💛",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BellaBear",
+            "#KidsStories",
+            "#SharingIsCaring",
+            "#Parenting"
+        ]
+    },
+    "email": {
+        "subject": "Bella Bear Shares Her Toy",
+        "preview": "Join Bella Bear in Sunny Forest as she learns how sharing makes playtime much more fun."
+    },
+    "youtube": {
+        "title": "Bella Bear Shares Her Toy | Wonderwood Valley Stories",
+        "description": "Join Bella Bear in Sunny Forest as she learns that sharing toys with friends makes playtime much more fun for everyone.",
+        "keywords": [
+            "Bella Bear",
+            "Bedtime01Fables",
+            "children story",
+            "sharing toys",
+            "Sunny Forest"
+        ]
+    },
+    "publishing": {
+        "hook": "Does your little one find it hard to share their toys?",
+        "instagram_caption_short": "Bella Bear has a shiny new toy car, but Milo wants to play too! Can Bella learn to share? Read along to find out. Save this story for your next reading time. #Bedtime01Fables #BellaBear",
+        "instagram_caption_long": "In today's Wonderwood Valley adventure, Bella Bear is playing in Sunny Forest with her new toy car when Milo the rabbit hops by. At first, Bella wants to keep the toy all to herself. But seeing her friend look sad helps Bella remember that kind hearts make happy days! She decides to share, and soon they are both having twice as much fun taking turns. This sweet story helps little ones learn empathy and the joy of sharing. Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#BellaBear",
+            "#KidsStories",
+            "#SharingIsCaring",
+            "#EmpathyForKids"
+        ],
+        "first_comment": "What is your little one's favorite toy to share with friends?",
+        "alt_text": "Bella Bear sharing a red toy car with Milo the rabbit in Sunny Forest.",
+        "call_to_action": "Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "How did Bella feel when she shared her toy with Milo?"
+    }
+}

@@ -3,35 +3,35 @@
 ## Story Information
 
 Title:
-Barnaby Bunny Breathes Slow
+Bella Bear Shares Her Toy
 
 Subtitle:
-A gentle night forest story for sleepy little ones
+A story about sharing with friends
 
 Theme:
-Night Forest
+Sharing Toys
 
 Moral:
-Taking slow breaths helps the body relax for sleep.
+Sharing makes playtime much more fun for everyone.
 
 Reading Time:
 2 minutes
 
 Target Age:
-4-7
+3-6
 
 ---
 
 ## Character
 
 Name:
-Barnaby Bunny
+Bella Bear
 
 Species:
-Rabbit
+Bear
 
 Personality:
-Gentle, Sleepy, Kind, Imaginative
+Kind, Helpful, Gentle, Patient
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-283
+231
 
 Generated:
-2026-12-06 07:59:56
+2026-12-28 07:13:49
 
 ---
 
