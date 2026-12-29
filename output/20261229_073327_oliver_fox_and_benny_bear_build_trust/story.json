@@ -1,0 +1,125 @@
+{
+    "story_info": {
+        "title": "Oliver Fox and Benny Bear Build Trust",
+        "subtitle": "A story about trust and friendship",
+        "theme": "Trust",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Friends trust each other to do the right thing."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Oliver Fox",
+            "species": "Fox",
+            "appearance": "Oliver is a slim young fox with bright orange-red fur, a fluffy white-tipped tail, and perky triangular ears. He has clever amber eyes and a playful, confident grin.",
+            "personality": "Funny, Creative, Friendly, Brave"
+        },
+        "supporting_characters": [
+            {
+                "name": "Benny Bear",
+                "species": "Bear",
+                "appearance": "A small brown bear cub with soft fuzzy ears and a round tummy",
+                "role": "Learns to trust Oliver with his favorite wooden toy"
+            }
+        ]
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital illustration of Oliver Fox, a slim young fox with bright orange-red fur and a fluffy white-tipped tail, playing in Maple Woods with Benny Bear, a small brown bear cub. Warm cinematic lighting, pastel colors, vertical composition for Instagram.",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Maple Woods",
+        "visual_action": "Oliver Fox and Benny Bear share a fun game together",
+        "visual_object": "a wooden toy car",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "A Sunny Afternoon",
+            "text": "Oliver Fox had a brand new wooden toy car. It rolled very fast on the grass. His good friend Benny Bear came over to play. Benny wanted to hold the car. Oliver held it tight for a second. Let us solve it together, thought Oliver. He knew sharing makes play fun.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "forest",
+            "icon": "tree",
+            "speaker_notes": "Introduce the characters and the toy."
+        },
+        {
+            "page": 2,
+            "title": "Sharing the Toy",
+            "text": "Oliver handed the toy car to Benny Bear. Benny smiled a big happy smile. He rolled the car back to Oliver. The car zoomed across the soft grass. Oliver laughed out loud. Trust means sharing your favorite things with a friend. Benny felt very happy too.",
+            "background_color": "#FFF2CC",
+            "visual_theme": "grass",
+            "icon": "sparkle",
+            "speaker_notes": "Show the act of sharing."
+        },
+        {
+            "page": 3,
+            "title": "A Little Wobble",
+            "text": "Benny ran fast with the car near the big stream. Oh no! The car rolled toward the water. Benny stopped just in time. Oliver ran over to see what happened. Benny looked a little bit sad. He thought he almost lost the toy car.",
+            "background_color": "#D5E8D4",
+            "visual_theme": "water",
+            "icon": "fish",
+            "speaker_notes": "Introduce the small challenge."
+        },
+        {
+            "page": 4,
+            "title": "Working Together",
+            "text": "Oliver did not get mad at his friend. He smiled and said it was okay. Let us solve it together! Oliver used a long stick to reach the car. Benny held Oliver by his paws so he stayed safe. Teamwork makes friendship strong every single day.",
+            "background_color": "#DAE8FC",
+            "visual_theme": "stick",
+            "icon": "tree",
+            "speaker_notes": "Show the solution and teamwork."
+        },
+        {
+            "page": 5,
+            "title": "Safe and Sound",
+            "text": "The toy car was safe in Oliver and Benny hands. Benny said thank you for being so kind. Oliver felt happy to help his best friend. They sat together on the warm grass. Trusting each other made their friendship grow bigger and stronger.",
+            "background_color": "#E1D5E7",
+            "visual_theme": "sun",
+            "icon": "smile",
+            "speaker_notes": "Conclude with a happy ending."
+        }
+    ],
+    "instagram": {
+        "caption": "Oliver Fox and Benny Bear learn that trust and sharing make playtime special for everyone.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#OliverFox",
+            "#KidsStories",
+            "#FriendshipGoals",
+            "#Parenting"
+        ]
+    },
+    "email": {
+        "subject": "Oliver Fox and Benny Bear Build Trust",
+        "preview": "Join Oliver Fox in Maple Woods for a sweet story about friendship and trust."
+    },
+    "youtube": {
+        "title": "Oliver Fox and Benny Bear Build Trust",
+        "description": "Join Oliver Fox and Benny Bear in Wonderwood Valley as they learn about trust and sharing.",
+        "keywords": [
+            "Oliver Fox",
+            "Wonderwood Valley",
+            "kids story",
+            "friendship",
+            "trust"
+        ]
+    },
+    "publishing": {
+        "hook": "Can Oliver Fox and Benny Bear keep a special toy safe?",
+        "instagram_caption_short": "Oliver Fox shares his favorite toy with Benny Bear. When a small accident happens, they learn why trust matters.",
+        "instagram_caption_long": "Oliver Fox is having a wonderful afternoon in Maple Woods when his friend Benny Bear comes over to play. Sharing a favorite toy is not always easy, but Oliver knows that trust makes friendship strong. When the toy almost rolls away, teamwork saves the day!",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#OliverFox",
+            "#KidsStories",
+            "#Friendship",
+            "#ChildrenBooks"
+        ],
+        "first_comment": "Has your little one ever learned how to share a favorite toy with a friend?",
+        "alt_text": "Oliver Fox and Benny Bear playing together in Maple Woods with a wooden toy car",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "What is your favorite toy to share with your friends?"
+    }
+}

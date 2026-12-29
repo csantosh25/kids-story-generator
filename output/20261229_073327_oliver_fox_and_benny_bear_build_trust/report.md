@@ -3,35 +3,35 @@
 ## Story Information
 
 Title:
-Bella Bear Helps Chiku Find His Nut
+Oliver Fox and Benny Bear Build Trust
 
 Subtitle:
-A sweet day in Sunny Forest
+A story about trust and friendship
 
 Theme:
-Helping Animals
+Trust
 
 Moral:
-Kind hearts make happy days!
+Friends trust each other to do the right thing.
 
 Reading Time:
 2 minutes
 
 Target Age:
-3-6
+4-7
 
 ---
 
 ## Character
 
 Name:
-Bella Bear
+Oliver Fox
 
 Species:
-Bear
+Fox
 
 Personality:
-Kind, Helpful, Gentle, Patient
+Funny, Creative, Friendly, Brave
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-179
+230
 
 Generated:
-2026-12-07 08:47:05
+2026-12-29 07:33:54
 
 ---
 
