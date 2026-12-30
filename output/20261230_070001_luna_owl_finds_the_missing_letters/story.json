@@ -1,0 +1,118 @@
+{
+    "story_info": {
+        "title": "Luna Owl Finds the Missing Letters",
+        "subtitle": "A fun letter hunt in the Old Oak Library",
+        "theme": "Letters",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Learning letters is fun when you look closely."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Luna Owl",
+            "species": "Owl",
+            "appearance": "Luna is a small owl with soft lavender-grey feathers, big round golden eyes, and two tufted feathers above her head like little eyebrows. Her wings have a gentle speckled pattern.",
+            "personality": "Wise, Curious, Calm, Encouraging"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D style, warm cinematic lighting, pastel colours, vertical composition, Luna Owl holding a wooden letter in the Old Oak Library with books and cozy shelves, children's book illustration style",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Old Oak Library",
+        "visual_action": "Luna Owl looks at a wooden letter with a magnifying glass",
+        "visual_object": "wooden letters",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "The Missing Letters",
+            "text": "Luna Owl sat in the Old Oak Library. She wanted to read her favorite book. But the big title words on the cover were gone! The letter blocks fell down on the floor. Luna looked at the messy pile.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "library",
+            "icon": "book",
+            "speaker_notes": "Introduce the problem clearly."
+        },
+        {
+            "page": 2,
+            "title": "Time to Look",
+            "text": "Luna wanted to know where the letters went. She hopped down from her high chair. She walked over to the wooden book shelf. She looked behind a big red book. What did she see there?",
+            "background_color": "#FFF2CC",
+            "visual_theme": "bookshelf",
+            "icon": "search",
+            "speaker_notes": "Show Luna starting her search."
+        },
+        {
+            "page": 3,
+            "title": "Finding a Letter",
+            "text": "Luna found a round letter hiding near the shelf. It was the letter O! It looked just like her big round golden eyes. Luna smiled a happy smile. She put the letter O back on top.",
+            "background_color": "#D5E8D4",
+            "visual_theme": "shelf",
+            "icon": "sparkle",
+            "speaker_notes": "First success in finding a letter."
+        },
+        {
+            "page": 4,
+            "title": "All Together Now",
+            "text": "Luna found three more letters on the soft rug. She put every letter back in its right spot. The book title shone bright and clear. Every question opens a new adventure!",
+            "background_color": "#E1D5E7",
+            "visual_theme": "room",
+            "icon": "heart",
+            "speaker_notes": "Happy resolution and catchphrase."
+        },
+        {
+            "page": 5,
+            "title": "Happy Reading",
+            "text": "Luna sat down with her book in the warm afternoon light. She felt very happy and proud. Learning letters is fun when you look closely. Luna turned the page to read.",
+            "background_color": "#DAE8FC",
+            "visual_theme": "sunset",
+            "icon": "smile",
+            "speaker_notes": "Calm and reassuring ending."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Luna Owl for a fun letter hunt in the Old Oak Library! 🦉📚 Help your little one spot letters in everyday places.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#LunaOwl",
+            "#KidsStories",
+            "#LearnLetters",
+            "#Parenting"
+        ]
+    },
+    "email": {
+        "subject": "Luna Owl Finds the Missing Letters",
+        "preview": "Join Luna Owl for a fun letter hunt in the Old Oak Library today!"
+    },
+    "youtube": {
+        "title": "Luna Owl Finds the Missing Letters | Wonderwood Valley Stories",
+        "description": "Join Luna Owl in the Old Oak Library as she hunts for missing letters in this warm, educational story for young children.",
+        "keywords": [
+            "Luna Owl",
+            "Wonderwood Valley",
+            "learning letters",
+            "kids stories",
+            "kindergarten stories"
+        ]
+    },
+    "publishing": {
+        "hook": "Can Luna Owl put the scrambled book title back together before storytime?",
+        "instagram_caption_short": "Luna Owl loves her books, but today the letters are missing! Join her fun letter hunt in the Old Oak Library. 🦉📚 Save this story for your next reading time.",
+        "instagram_caption_long": "Luna Owl is ready to read in the cozy Old Oak Library, but oh no—the title letters have fallen off the cover! With her curious eyes and calm spirit, Luna starts a fun search behind books and shelves to find them one by one. This sweet afternoon adventure helps young children notice shapes and letters all around them in everyday life. Save this story for your next reading time and share it with a friend! 💛",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#LunaOwl",
+            "#KidsStories",
+            "#LearnLetters",
+            "#Parenting"
+        ],
+        "first_comment": "What is your little one's favorite letter of the alphabet? Tell us below! 👇",
+        "alt_text": "Luna Owl with lavender-grey feathers and big golden eyes holding a wooden letter in the cozy Old Oak Library.",
+        "call_to_action": "Save → 📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "Can you find a letter O in the room right now?"
+    }
+}

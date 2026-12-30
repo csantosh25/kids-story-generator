@@ -3,48 +3,48 @@
 ## Story Information
 
 Title:
-Barnaby Bunny Feels the Gentle Wind
+Luna Owl Finds the Missing Letters
 
 Subtitle:
-A Sunday evening relaxation story
+A fun letter hunt in the Old Oak Library
 
 Theme:
-Gentle Wind
+Letters
 
 Moral:
-Quiet breathing helps the body rest.
+Learning letters is fun when you look closely.
 
 Reading Time:
 2 minutes
 
 Target Age:
-3-6
+4-7
 
 ---
 
 ## Character
 
 Name:
-Barnaby Bunny
+Luna Owl
 
 Species:
-Rabbit
+Owl
 
 Personality:
-Gentle, Sleepy, Kind, Imaginative
+Wise, Curious, Calm, Encouraging
 
 ---
 
 ## Statistics
 
 Slides:
-4
+5
 
 Total Words:
-138
+172
 
 Generated:
-2026-12-13 13:44:48
+2026-12-30 07:00:24
 
 ---
 

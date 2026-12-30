@@ -1,33 +1,5 @@
 [
     {
-        "content_id": "KS-000064",
-        "created_date": "2026-12-13",
-        "status": "completed",
-        "title": "Barnaby Bunny Feels the Gentle Wind",
-        "theme": "Gentle Wind",
-        "character": {
-            "name": "Barnaby Bunny",
-            "species": "Rabbit"
-        },
-        "folder": "output/20261213_134422_barnaby_bunny_feels_the_gentle_wind",
-        "instagram": {
-            "posted": true,
-            "post_url": ""
-        },
-        "pinterest": {
-            "posted": false,
-            "pin_url": ""
-        },
-        "reel": {
-            "generated": false,
-            "video": ""
-        },
-        "youtube": {
-            "posted": false,
-            "url": ""
-        }
-    },
-    {
         "content_id": "KS-000065",
         "created_date": "2026-12-14",
         "status": "completed",
@@ -262,6 +234,34 @@
             "species": "Fox"
         },
         "folder": "output/20261229_073327_oliver_fox_and_benny_bear_build_trust",
+        "instagram": {
+            "posted": true,
+            "post_url": ""
+        },
+        "pinterest": {
+            "posted": false,
+            "pin_url": ""
+        },
+        "reel": {
+            "generated": false,
+            "video": ""
+        },
+        "youtube": {
+            "posted": false,
+            "url": ""
+        }
+    },
+    {
+        "content_id": "KS-000074",
+        "created_date": "2026-12-30",
+        "status": "completed",
+        "title": "Luna Owl Finds the Missing Letters",
+        "theme": "Letters",
+        "character": {
+            "name": "Luna Owl",
+            "species": "Owl"
+        },
+        "folder": "output/20261230_070001_luna_owl_finds_the_missing_letters",
         "instagram": {
             "posted": true,
             "post_url": ""
