@@ -3,16 +3,16 @@
 ## Story Information
 
 Title:
-Bella Bear Shares Her Red Ball
+Toby Turtle Helps the Baby Flowers
 
 Subtitle:
-Bella learns how sharing makes playtime fun
+A little turtle learns to protect nature
 
 Theme:
-Sharing Toys
+Flowers
 
 Moral:
-Sharing toys brings joy to friends
+Always love and protect nature.
 
 Reading Time:
 2 minutes
@@ -25,13 +25,13 @@ Target Age:
 ## Character
 
 Name:
-Bella Bear
+Toby Turtle
 
 Species:
-Bear
+Sea Turtle
 
 Personality:
-Kind, Helpful, Gentle, Patient
+Patient, Thoughtful, Nature Lover, Calm
 
 ---
 
@@ -41,10 +41,10 @@ Slides:
 5
 
 Total Words:
-207
+164
 
 Generated:
-2026-12-14 14:43:48
+2026-12-31 07:04:47
 
 ---
 

@@ -1,0 +1,118 @@
+{
+    "story_info": {
+        "title": "Toby Turtle Helps the Baby Flowers",
+        "subtitle": "A little turtle learns to protect nature",
+        "theme": "Flowers",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Always love and protect nature."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Toby Turtle",
+            "species": "Sea Turtle",
+            "appearance": "Toby is a young sea turtle with a rounded teal-green shell patterned in soft swirls, gentle brown eyes, and smooth blue-green flippers. He has a calm, unhurried expression.",
+            "personality": "Patient, Thoughtful, Nature Lover, Calm"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-style 3D digital art of Toby Turtle, a young sea turtle with a rounded teal-green shell and smooth blue-green flippers, looking at bright yellow flowers in a sunny meadow. Soft cinematic lighting, pastel colors, children's book illustration, vertical composition, Instagram friendly.",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "a sunny flower meadow near Crystal Lake",
+        "visual_action": "Toby Turtle looks kindly at some small yellow flowers",
+        "visual_object": "bright yellow wildflowers",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "The Flower Meadow",
+            "text": "Toby Turtle went to Blossom Meadow. The sun was warm and bright. Yellow and red flowers grew all around. Toby smiled. He loved to look at the plants. Slow and steady discovers wonders!",
+            "background_color": "#FDE9D9",
+            "visual_theme": "meadow",
+            "icon": "flower",
+            "speaker_notes": "Introduce Toby in the sunny meadow."
+        },
+        {
+            "page": 2,
+            "title": "A Sad Little Plant",
+            "text": "Toby walked slow and steady through the grass. He stopped by a small rock. A little yellow flower bent its head down. Its leaves were dry. It looked very sad.",
+            "background_color": "#FFF2CC",
+            "visual_theme": "meadow",
+            "icon": "flower",
+            "speaker_notes": "Show Toby finding the sad little flower."
+        },
+        {
+            "page": 3,
+            "title": "Time to Help",
+            "text": "Toby wanted to help. He went to Crystal Lake. He used his blue-green flippers to carry cool water in a big leaf. Toby walked back very carefully. He did not want to spill a drop.",
+            "background_color": "#D5E8D4",
+            "visual_theme": "lake",
+            "icon": "water",
+            "speaker_notes": "Toby fetching water from the lake."
+        },
+        {
+            "page": 4,
+            "title": "A Happy Flower",
+            "text": "Toby poured the cool water on the soil. The little flower drank the water. It lifted its head up high. It turned bright yellow again. The flower looked very happy.",
+            "background_color": "#E1D5E7",
+            "visual_theme": "meadow",
+            "icon": "smile",
+            "speaker_notes": "The flower cheering up after getting water."
+        },
+        {
+            "page": 5,
+            "title": "Protecting Nature",
+            "text": "Toby sat on the soft grass. He felt warm inside. Helping plants grow is a good thing to do. Toby smiled at his new friend. Nature is special, and we must always take care of it.",
+            "background_color": "#DAE8FC",
+            "visual_theme": "meadow",
+            "icon": "heart",
+            "speaker_notes": "Calm and happy ending with Toby in the meadow."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Toby Turtle in Blossom Meadow as he helps a thirsty little flower bloom! 🐢💛 Discover how small acts of kindness protect nature. Save this story for your next reading time. #Bedtime01Fables #TobyTurtle",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#TobyTurtle",
+            "#KidsStories",
+            "#NatureLovers",
+            "#ChildrensBooks"
+        ]
+    },
+    "email": {
+        "subject": "Toby Turtle Helps the Baby Flowers 🐢",
+        "preview": "Join Toby Turtle in a sweet outdoor adventure about loving and protecting nature."
+    },
+    "youtube": {
+        "title": "Toby Turtle Helps the Baby Flowers | Wonderwood Valley Stories",
+        "description": "Join Toby Turtle in Blossom Meadow as he learns how to care for plants and protect nature in Wonderwood Valley. A warm, gentle story for kids aged 4-7.",
+        "keywords": [
+            "Toby Turtle",
+            "Wonderwood Valley",
+            "kids stories",
+            "nature story",
+            "childrens books"
+        ]
+    },
+    "publishing": {
+        "hook": "What happens when Toby Turtle finds a sad little flower in the meadow?",
+        "instagram_caption_short": "Join Toby Turtle in Blossom Meadow as he helps a thirsty little flower bloom! Discover how small acts of kindness protect nature. 🐢💛 Save this story for your next reading time.",
+        "instagram_caption_long": "Step into Wonderwood Valley with Toby Turtle! Today, Toby takes a slow and steady walk through Blossom Meadow and finds a little yellow flower that looks very sad and dry. Using a big leaf and water from Crystal Lake, Toby helps his tiny plant friend stand tall again. A wonderful story to teach little ones about caring for the world around them. 🌿🐢 Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#TobyTurtle",
+            "#KidsStories",
+            "#NatureLovers",
+            "#ChildrensBooks"
+        ],
+        "first_comment": "What is your little one's favourite flower? Tell us below! 👇",
+        "alt_text": "Toby Turtle looking at a bright yellow flower in a sunny meadow.",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "How can we help take care of the plants and flowers in our garden?"
+    }
+}
