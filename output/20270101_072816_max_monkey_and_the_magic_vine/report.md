@@ -3,16 +3,16 @@
 ## Story Information
 
 Title:
-Luna Owl Finds the Colors of Blossom Meadow
+Max Monkey and the Magic Vine
 
 Subtitle:
-A bright Wednesday color adventure
+A Fun Jungle Quest
 
 Theme:
-Colors
+Magic Forest
 
 Moral:
-Looking closely helps us see the beauty all around us.
+Being brave helps us try new things.
 
 Reading Time:
 2 minutes
@@ -25,26 +25,26 @@ Target Age:
 ## Character
 
 Name:
-Luna Owl
+Max Monkey
 
 Species:
-Owl
+Monkey
 
 Personality:
-Wise, Curious, Calm, Encouraging
+Adventurous, Playful, Energetic, Curious
 
 ---
 
 ## Statistics
 
 Slides:
-4
+5
 
 Total Words:
-138
+195
 
 Generated:
-2026-12-16 11:53:03
+2027-01-01 07:28:38
 
 ---
 

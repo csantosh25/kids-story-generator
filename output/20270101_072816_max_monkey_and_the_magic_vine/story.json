@@ -1,0 +1,118 @@
+{
+    "story_info": {
+        "title": "Max Monkey and the Magic Vine",
+        "subtitle": "A Fun Jungle Quest",
+        "theme": "Magic Forest",
+        "target_age": "4-7",
+        "reading_time": "2 minutes",
+        "moral": "Being brave helps us try new things."
+    },
+    "character_sheet": {
+        "main_character": {
+            "name": "Max Monkey",
+            "species": "Monkey",
+            "appearance": "Max is a small, energetic monkey with soft brown fur, a lighter tan face and belly, big curious eyes, and a long curling tail. He has an eager, wide-open smile.",
+            "personality": "Adventurous, Playful, Energetic, Curious"
+        },
+        "supporting_characters": []
+    },
+    "cover": {
+        "prompt": "Pixar-quality 3D digital illustration of Max Monkey in Adventure Jungle, soft warm cinematic lighting, pastel colors, vertical composition, children's book style",
+        "negative_prompt": "text, watermark, blurry, logo",
+        "style": "Pixar 3D",
+        "title_position": "bottom",
+        "setting": "Adventure Jungle",
+        "visual_action": "Max Monkey looking at a glowing magic vine",
+        "visual_object": "glowing green vine",
+        "mood": "warm and cheerful"
+    },
+    "slides": [
+        {
+            "page": 1,
+            "title": "The Magic Call",
+            "text": "Max Monkey played in Adventure Jungle today. The sun felt warm and bright. A green leaf fell from a tall tree. It had a sparkly golden line on it. Adventure is waiting! said Max with a big smile.",
+            "background_color": "#FDE9D9",
+            "visual_theme": "forest",
+            "icon": "tree",
+            "speaker_notes": "Introduce Max and the jungle setting."
+        },
+        {
+            "page": 2,
+            "title": "The Shiny Vine",
+            "text": "Max ran down the jungle path. He stopped by the big river. A special vine hung from the old branch. It glowed with soft green light. Max wanted to swing on it. But the vine sat very high up.",
+            "background_color": "#E2F0D9",
+            "visual_theme": "magic",
+            "icon": "sparkle",
+            "speaker_notes": "Present the small challenge of reaching the high vine."
+        },
+        {
+            "page": 3,
+            "title": "A Brave Leap",
+            "text": "Max felt a little scared. The jump looked too big. He took a deep breath. I can do this, said Max. He used his strong tail to hold a branch. Then he gave a big jump into the air.",
+            "background_color": "#FFF2CC",
+            "visual_theme": "forest",
+            "icon": "tree",
+            "speaker_notes": "Show Max building confidence and taking action."
+        },
+        {
+            "page": 4,
+            "title": "Up We Go",
+            "text": "Max caught the shiny vine! His hands held the green stem tight. The vine began to lift him up. Max laughed with joy. He saw the whole jungle from the top of the trees. Everything looked so small and green.",
+            "background_color": "#D5E8D4",
+            "visual_theme": "magic",
+            "icon": "sparkle",
+            "speaker_notes": "Celebrate the success of the quest."
+        },
+        {
+            "page": 5,
+            "title": "A Happy Monkey",
+            "text": "Max swung back down to the soft grass. He felt so proud of his brave jump. He sat down by the river to rest. Max smiled a big happy smile. It was a very good day in the jungle.",
+            "background_color": "#F8CECC",
+            "visual_theme": "forest",
+            "icon": "tree",
+            "speaker_notes": "Provide a calm, warm, and happy ending."
+        }
+    ],
+    "instagram": {
+        "caption": "Join Max Monkey on a brave jungle quest in Adventure Jungle today! 🐒✨ Save this fun story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#MaxMonkey",
+            "#KidsStories",
+            "#Confidence",
+            "#ChildrenBooks"
+        ]
+    },
+    "email": {
+        "subject": "Max Monkey and the Magic Vine",
+        "preview": "Read our latest adventure story set in Adventure Jungle with Max Monkey."
+    },
+    "youtube": {
+        "title": "Max Monkey and the Magic Vine | Wonderwood Valley Stories",
+        "description": "Join Max Monkey on a fun adventure in Adventure Jungle as he learns to be brave and try new things.",
+        "keywords": [
+            "Max Monkey",
+            "Wonderwood Valley",
+            "children story",
+            "adventure jungle",
+            "kids books"
+        ]
+    },
+    "publishing": {
+        "hook": "Can Max Monkey be brave enough to reach the glowing magic vine?",
+        "instagram_caption_short": "Max Monkey finds a glowing vine in Adventure Jungle! Can he be brave and reach it? 🐒✨ Save this story for your next reading time.",
+        "instagram_caption_long": "Adventure is waiting in Wonderwood Valley! Today, Max Monkey discovers a glowing green vine high up by the river in Adventure Jungle. At first, the jump feels a little too big. But with a deep breath and a brave heart, Max takes a leap and discovers how wonderful it feels to try something new. Read this sweet story with your little one today to talk about building confidence. 📚 Save this story for your next reading time.",
+        "hashtags": [
+            "#Bedtime01Fables",
+            "#MaxMonkey",
+            "#KidsStories",
+            "#Confidence",
+            "#ChildrenBooks"
+        ],
+        "first_comment": "What is something brave your little one did today? Tell us below! 💛",
+        "alt_text": "Max Monkey looking up at a glowing green vine in a bright jungle with soft 3D Pixar style lighting.",
+        "call_to_action": "📚 Save this story for your next reading time.",
+        "best_posting_time": "7:00–9:00 PM IST — our established Instagram posting window.",
+        "parent_question": "When was a time you felt brave like Max Monkey today?"
+    }
+}

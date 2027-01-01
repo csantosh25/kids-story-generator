@@ -1,33 +1,5 @@
 [
     {
-        "content_id": "KS-000066",
-        "created_date": "2026-12-16",
-        "status": "completed",
-        "title": "Luna Owl Finds the Colors of Blossom Meadow",
-        "theme": "Colors",
-        "character": {
-            "name": "Luna Owl",
-            "species": "Owl"
-        },
-        "folder": "output/20261216_115242_luna_owl_finds_the_colors_of_blossom_meadow",
-        "instagram": {
-            "posted": true,
-            "post_url": ""
-        },
-        "pinterest": {
-            "posted": false,
-            "pin_url": ""
-        },
-        "reel": {
-            "generated": false,
-            "video": ""
-        },
-        "youtube": {
-            "posted": false,
-            "url": ""
-        }
-    },
-    {
         "content_id": "KS-000067",
         "created_date": "2026-12-17",
         "status": "completed",
@@ -262,6 +234,34 @@
             "species": "Sea Turtle"
         },
         "folder": "output/20261231_070425_toby_turtle_helps_the_baby_flowers",
+        "instagram": {
+            "posted": true,
+            "post_url": ""
+        },
+        "pinterest": {
+            "posted": false,
+            "pin_url": ""
+        },
+        "reel": {
+            "generated": false,
+            "video": ""
+        },
+        "youtube": {
+            "posted": false,
+            "url": ""
+        }
+    },
+    {
+        "content_id": "KS-000076",
+        "created_date": "2027-01-01",
+        "status": "completed",
+        "title": "Max Monkey and the Magic Vine",
+        "theme": "Magic Forest",
+        "character": {
+            "name": "Max Monkey",
+            "species": "Monkey"
+        },
+        "folder": "output/20270101_072816_max_monkey_and_the_magic_vine",
         "instagram": {
             "posted": true,
             "post_url": ""
